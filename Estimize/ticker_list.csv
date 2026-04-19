@@ -1,0 +1,2237 @@
+,name,ticker,industry,category
+0,Genuine Parts Company,GPC,auto-components,consumer-discretionary
+1,"Autoliv, Inc.",ALV,auto-components,consumer-discretionary
+2,Gentex Corp.,GNTX,auto-components,consumer-discretionary
+3,"Veoneer, Inc.",VNE,auto-components,consumer-discretionary
+4,"Tower International, Inc.",TOWR,auto-components,consumer-discretionary
+5,Dana Incorporated,DAN,auto-components,consumer-discretionary
+6,Standard Motor Products Inc.,SMP,auto-components,consumer-discretionary
+7,"Allison Transmission Holdings, Inc.",ALSN,auto-components,consumer-discretionary
+8,"Dorman Products, Inc.",DORM,auto-components,consumer-discretionary
+9,"Stoneridge, Inc.",SRI,auto-components,consumer-discretionary
+10,BorgWarner Inc.,BWA,auto-components,consumer-discretionary
+11,LKQ Corp.,LKQ,auto-components,consumer-discretionary
+12,Aptiv PLC,APTV,auto-components,consumer-discretionary
+13,Cooper Tire & Rubber Co.,CTB,auto-components,consumer-discretionary
+14,Gentherm Inc.,THRM,auto-components,consumer-discretionary
+15,Visteon Corp.,VC,auto-components,consumer-discretionary
+16,Goodyear Tire & Rubber Co.,GT,auto-components,consumer-discretionary
+17,Lear Corp.,LEA,auto-components,consumer-discretionary
+18,American Axle & Manufacturing Holdings Inc.,AXL,auto-components,consumer-discretionary
+19,"Tenneco, Inc.",TEN,auto-components,consumer-discretionary
+20,"Superior Industries International, Inc.",SUP,auto-components,consumer-discretionary
+21,"The Shyft Group, Inc.",SHYF,auto-components,consumer-discretionary
+22,"Core-Mark Holding Company, Inc.",CORE,auto-components,consumer-discretionary
+23,Horizon Global Corporation,HZN,auto-components,consumer-discretionary
+24,Modine Manufacturing Company,MOD,auto-components,consumer-discretionary
+25,"Icahn Enterprises, L.P.",IEP,auto-components,consumer-discretionary
+26,"Magna International, Inc.",MGA,auto-components,consumer-discretionary
+27,"Motorcar Parts of America, Inc.",MPAA,auto-components,consumer-discretionary
+28,Fox Factory Holding Corp,FOXF,auto-components,consumer-discretionary
+29,Winnebago Industries Inc.,WGO,automobiles,consumer-discretionary
+30,Tesla Inc.,TSLA,automobiles,consumer-discretionary
+31,"Harley-Davidson, Inc.",HOG,automobiles,consumer-discretionary
+32,Ford Motor Co.,F,automobiles,consumer-discretionary
+33,Fiat Chrysler Automobiles NV,FCAU,automobiles,consumer-discretionary
+34,Ferrari N.V.,RACE,automobiles,consumer-discretionary
+35,General Motors Company,GM,automobiles,consumer-discretionary
+36,Honda Motor Co. Ltd ADR,HMC,automobiles,consumer-discretionary
+37,"Nio, Inc. ADS",NIO,automobiles,consumer-discretionary
+38,Thor Industries Inc.,THO,automobiles,consumer-discretionary
+39,Winnebago Industries Inc.,WGO,automobiles,consumer-discretionary
+40,Pool Corp.,POOL,distributors,consumer-discretionary
+41,New Oriental Education & Technology Group,EDU,diversified-consumer-services,consumer-discretionary
+42,TAL Education Group,TAL,diversified-consumer-services,consumer-discretionary
+43,"K12, Inc.",LRN,diversified-consumer-services,consumer-discretionary
+44,Carriage Services Inc,CSV,diversified-consumer-services,consumer-discretionary
+45,"Zovio, Inc.",ZVO,diversified-consumer-services,consumer-discretionary
+46,Service Corp. International,SCI,diversified-consumer-services,consumer-discretionary
+47,"Weight Watchers International, Inc.",WW,diversified-consumer-services,consumer-discretionary
+48,Sotheby's,BID,diversified-consumer-services,consumer-discretionary
+49,Regis Corp.,RGS,diversified-consumer-services,consumer-discretionary
+50,"Ascent Capital Group, Inc.",ASCMA,diversified-consumer-services,consumer-discretionary
+51,"Frontdoor, Inc.",FTDR,diversified-consumer-services,consumer-discretionary
+52,Terminix Global Holdings,TMX,diversified-consumer-services,consumer-discretionary
+53,"Strategic Education, Inc.",STRA,diversified-consumer-services,consumer-discretionary
+54,HMH Holdings,HMHC,diversified-consumer-services,consumer-discretionary
+55,"Grand Canyon Education, Inc.",LOPE,diversified-consumer-services,consumer-discretionary
+56,Adtalem Global Education Inc.,ATGE,diversified-consumer-services,consumer-discretionary
+57,"Bright Horizons Family Solutions, Inc.",BFAM,diversified-consumer-services,consumer-discretionary
+58,Perdoceo Education Corporation,PRDO,diversified-consumer-services,consumer-discretionary
+59,"American Public Education, Inc.",APEI,diversified-consumer-services,consumer-discretionary
+60,"Hillenbrand, Inc.",HI,diversified-consumer-services,consumer-discretionary
+61,StoneMor Partners L.P.,STON,diversified-consumer-services,consumer-discretionary
+62,Matthews International Corporation,MATW,diversified-consumer-services,consumer-discretionary
+63,"H&R Block, Inc.",HRB,diversified-consumer-services,consumer-discretionary
+64,"Domino's Pizza, Inc.",DPZ,hotels-restaurants-and-leisure,consumer-discretionary
+65,International Speedway Corp.,ISCA,hotels-restaurants-and-leisure,consumer-discretionary
+66,Carnival Corporation,CCL,hotels-restaurants-and-leisure,consumer-discretionary
+67,Sonic Corp.,SONC,hotels-restaurants-and-leisure,consumer-discretionary
+68,Restaurant Brands International Inc,QSR,hotels-restaurants-and-leisure,consumer-discretionary
+69,Del Taco Restaurants Inc,TACO,hotels-restaurants-and-leisure,consumer-discretionary
+70,"Chipotle Mexican Grill, Inc.",CMG,hotels-restaurants-and-leisure,consumer-discretionary
+71,Las Vegas Sands Corp.,LVS,hotels-restaurants-and-leisure,consumer-discretionary
+72,"BJ's Restaurants, Inc.",BJRI,hotels-restaurants-and-leisure,consumer-discretionary
+73,"Bloomin' Brands, Inc.",BLMN,hotels-restaurants-and-leisure,consumer-discretionary
+74,Boyd Gaming Corp.,BYD,hotels-restaurants-and-leisure,consumer-discretionary
+75,Denny's Corporation,DENN,hotels-restaurants-and-leisure,consumer-discretionary
+76,Brinker International Inc.,EAT,hotels-restaurants-and-leisure,consumer-discretionary
+77,"Wyndham Destinations, Inc.",WYND,hotels-restaurants-and-leisure,consumer-discretionary
+78,Six Flags Entertainment Corporation,SIX,hotels-restaurants-and-leisure,consumer-discretionary
+79,"DineEquity, Inc.",DIN,hotels-restaurants-and-leisure,consumer-discretionary
+80,Texas Roadhouse Inc.,TXRH,hotels-restaurants-and-leisure,consumer-discretionary
+81,Churchill Downs Inc.,CHDN,hotels-restaurants-and-leisure,consumer-discretionary
+82,Noodles & Company,NDLS,hotels-restaurants-and-leisure,consumer-discretionary
+83,Yum China Holdings Inc.,YUMC,hotels-restaurants-and-leisure,consumer-discretionary
+84,"Habit Restaurants, Inc.",HABT,hotels-restaurants-and-leisure,consumer-discretionary
+85,"Yum! Brands, Inc.",YUM,hotels-restaurants-and-leisure,consumer-discretionary
+86,Royal Caribbean Cruises Ltd.,RCL,hotels-restaurants-and-leisure,consumer-discretionary
+87,"Dunkin' Brands Group, Inc.",DNKN,hotels-restaurants-and-leisure,consumer-discretionary
+88,Penn National Gaming Inc.,PENN,hotels-restaurants-and-leisure,consumer-discretionary
+89,Starbucks Corporation,SBUX,hotels-restaurants-and-leisure,consumer-discretionary
+90,MGM Resorts International,MGM,hotels-restaurants-and-leisure,consumer-discretionary
+91,"Shake Shack, Inc.",SHAK,hotels-restaurants-and-leisure,consumer-discretionary
+92,The Cheesecake Factory Incorporated,CAKE,hotels-restaurants-and-leisure,consumer-discretionary
+93,"El Pollo Loco Holdings, Inc.",LOCO,hotels-restaurants-and-leisure,consumer-discretionary
+94,"Monarch Casino & Resort, Inc.",MCRI,hotels-restaurants-and-leisure,consumer-discretionary
+95,Ruth's Hospitality Group Inc.,RUTH,hotels-restaurants-and-leisure,consumer-discretionary
+96,Wingstop Inc.,WING,hotels-restaurants-and-leisure,consumer-discretionary
+97,Del Frisco's Restaurant Group Inc.,DFRG,hotels-restaurants-and-leisure,consumer-discretionary
+98,The Marcus Corporation,MCS,hotels-restaurants-and-leisure,consumer-discretionary
+99,Belmond Ltd.,BEL,hotels-restaurants-and-leisure,consumer-discretionary
+100,The Wendy's Company,WEN,hotels-restaurants-and-leisure,consumer-discretionary
+101,"Hilton Worldwide Holdings, Inc.",HLT,hotels-restaurants-and-leisure,consumer-discretionary
+102,Cedar Fair LP,FUN,hotels-restaurants-and-leisure,consumer-discretionary
+103,Speedway Motorsports Inc.,TRK,hotels-restaurants-and-leisure,consumer-discretionary
+104,Hyatt Hotels Corporation,H,hotels-restaurants-and-leisure,consumer-discretionary
+105,Marriott Vacations Worldwide Corp.,VAC,hotels-restaurants-and-leisure,consumer-discretionary
+106,Scientific Games Corporation,SGMS,hotels-restaurants-and-leisure,consumer-discretionary
+107,"Fiesta Restaurant Group, Inc.",FRGI,hotels-restaurants-and-leisure,consumer-discretionary
+108,Papa John's International Inc.,PZZA,hotels-restaurants-and-leisure,consumer-discretionary
+109,Choice Hotels International Inc.,CHH,hotels-restaurants-and-leisure,consumer-discretionary
+110,Melco Resorts & Entertainment Limited,MLCO,hotels-restaurants-and-leisure,consumer-discretionary
+111,"SeaWorld Entertainment, Inc.",SEAS,hotels-restaurants-and-leisure,consumer-discretionary
+112,Carrols Restaurant Group Inc,TAST,hotels-restaurants-and-leisure,consumer-discretionary
+113,"Cracker Barrel Old Country Store, Inc.",CBRL,hotels-restaurants-and-leisure,consumer-discretionary
+114,Wynn Resorts Ltd.,WYNN,hotels-restaurants-and-leisure,consumer-discretionary
+115,Red Robin Gourmet Burgers Inc.,RRGB,hotels-restaurants-and-leisure,consumer-discretionary
+116,Chuy's Holdings Inc.,CHUY,hotels-restaurants-and-leisure,consumer-discretionary
+117,"Planet Fitness, Inc.",PLNT,hotels-restaurants-and-leisure,consumer-discretionary
+118,"Bojangles', Inc.",BOJA,hotels-restaurants-and-leisure,consumer-discretionary
+119,Potbelly Corporation,PBPB,hotels-restaurants-and-leisure,consumer-discretionary
+120,"Caesars Entertainment, Inc.",CZR,hotels-restaurants-and-leisure,consumer-discretionary
+121,"Kona Grill, Inc.",KONA,hotels-restaurants-and-leisure,consumer-discretionary
+122,"Marriott International, Inc.",MAR,hotels-restaurants-and-leisure,consumer-discretionary
+123,McDonald's Corp.,MCD,hotels-restaurants-and-leisure,consumer-discretionary
+124,Norwegian Cruise Line Holdings,NCLH,hotels-restaurants-and-leisure,consumer-discretionary
+125,"Extended Stay America, Inc.",STAY,hotels-restaurants-and-leisure,consumer-discretionary
+126,"Zoes Kitchen, Inc.",ZOES,hotels-restaurants-and-leisure,consumer-discretionary
+127,DraftKings Inc.,DKNG,hotels-restaurants-and-leisure,consumer-discretionary
+128,"Kura Sushi USA, Inc.",KRUS,hotels-restaurants-and-leisure,consumer-discretionary
+129,Aramark,ARMK,hotels-restaurants-and-leisure,consumer-discretionary
+130,Jack in the Box Inc.,JACK,hotels-restaurants-and-leisure,consumer-discretionary
+131,Tuniu Corp,TOUR,hotels-restaurants-and-leisure,consumer-discretionary
+132,Vail Resorts Inc.,MTN,hotels-restaurants-and-leisure,consumer-discretionary
+133,"Dave & Buster's Entertainment, Inc",PLAY,hotels-restaurants-and-leisure,consumer-discretionary
+134,Carnival Corporation,CCL,hotels-restaurants-and-leisure,consumer-discretionary
+135,"Darden Restaurants, Inc.",DRI,hotels-restaurants-and-leisure,consumer-discretionary
+136,"Bassett Furniture Industries, Inc.",BSET,household-durables,consumer-discretionary
+137,Helen of Troy Limited,HELE,household-durables,consumer-discretionary
+138,NVR Inc.,NVR,household-durables,consumer-discretionary
+139,iRobot Corporation,IRBT,household-durables,consumer-discretionary
+140,Whirlpool Corp.,WHR,household-durables,consumer-discretionary
+141,Meritage Homes Corporation,MTH,household-durables,consumer-discretionary
+142,"PulteGroup, Inc.",PHM,household-durables,consumer-discretionary
+143,"Libbey, Inc",LBY,household-durables,consumer-discretionary
+144,Garmin Ltd.,GRMN,household-durables,consumer-discretionary
+145,Tupperware Brands Corporation,TUP,household-durables,consumer-discretionary
+146,Taylor Morrison Home Corporation,TMHC,household-durables,consumer-discretionary
+147,"M/I Homes, Inc.",MHO,household-durables,consumer-discretionary
+148, Sony Corp. ADR,SNE,household-durables,consumer-discretionary
+149,"Century Communities, Inc.",CCS,household-durables,consumer-discretionary
+150,Tempur Sealy International Inc.,TPX,household-durables,consumer-discretionary
+151,MDC Holdings Inc.,MDC,household-durables,consumer-discretionary
+152,Mohawk Industries Inc.,MHK,household-durables,consumer-discretionary
+153,Ethan Allen Interiors Inc.,ETH,household-durables,consumer-discretionary
+154,Newell Rubbermaid Inc.,NWL,household-durables,consumer-discretionary
+155,"Leggett & Platt, Incorporated",LEG,household-durables,consumer-discretionary
+156,LGI Homes Inc,LGIH,household-durables,consumer-discretionary
+157,TopBuild Corp.,BLD,household-durables,consumer-discretionary
+158,William Lyon Homes,WLH,household-durables,consumer-discretionary
+159,"Roku, Inc.",ROKU,household-durables,consumer-discretionary
+160,Universal Electronics Inc.,UEIC,household-durables,consumer-discretionary
+161,ZAGG Incorporated,ZAGG,household-durables,consumer-discretionary
+162,DR Horton Inc.,DHI,household-durables,consumer-discretionary
+163,La-Z-Boy Inc.,LZB,household-durables,consumer-discretionary
+164,"Sonos, Inc.",SONO,household-durables,consumer-discretionary
+165,"Kirkland's, Inc.",KIRK,household-durables,consumer-discretionary
+166,Toll Brothers Inc.,TOL,household-durables,consumer-discretionary
+167,Hovnanian Enterprises Inc.,HOV,household-durables,consumer-discretionary
+168,The Lovesac Company,LOVE,household-durables,consumer-discretionary
+169,SodaStream International Ltd.,SODA,household-durables,consumer-discretionary
+170,"Netflix, Inc.",NFLX,internet-and-catalog-retail,consumer-discretionary
+171,PetMed Express Inc,PETS,internet-and-catalog-retail,consumer-discretionary
+172,Chegg Inc,CHGG,internet-and-catalog-retail,consumer-discretionary
+173,MakeMyTrip Limited,MMYT,internet-and-catalog-retail,consumer-discretionary
+174,"Shutterfly, Inc.",SFLY,internet-and-catalog-retail,consumer-discretionary
+175,"Nutrisystem, Inc.",NTRI,internet-and-catalog-retail,consumer-discretionary
+176,Fiverr International Ltd.,FVRR,internet-and-catalog-retail,consumer-discretionary
+177,Overstock.com Inc.,OSTK,internet-and-catalog-retail,consumer-discretionary
+178,Blue Apron Holdings Inc.,APRN,internet-and-catalog-retail,consumer-discretionary
+179,Travelport Worldwide Limited,TVPT,internet-and-catalog-retail,consumer-discretionary
+180,1-800-Flowers.com Inc,FLWS,internet-and-catalog-retail,consumer-discretionary
+181,Amazon.com Inc.,AMZN,internet-and-catalog-retail,consumer-discretionary
+182,"Wayfair, Inc.",W,internet-and-catalog-retail,consumer-discretionary
+183,Expedia Inc.,EXPE,internet-and-catalog-retail,consumer-discretionary
+184,Alibaba Group Holding Ltd.,BABA,internet-and-catalog-retail,consumer-discretionary
+185,Windstream,WIN,internet-and-catalog-retail,consumer-discretionary
+186,Booking Holdings Inc.,BKNG,internet-and-catalog-retail,consumer-discretionary
+187,"Groupon, Inc.",GRPN,internet-and-catalog-retail,consumer-discretionary
+188,TripAdvisor Inc,TRIP,internet-and-catalog-retail,consumer-discretionary
+189,"The RealReal, Inc.",REAL,internet-and-catalog-retail,consumer-discretionary
+190,Jumia Technologies AG,JMIA,internet-and-catalog-retail,consumer-discretionary
+191,"Revolve Group, Inc.",RVLV,internet-and-catalog-retail,consumer-discretionary
+192,"Pinduoduo, Inc.",PDD,internet-and-catalog-retail,consumer-discretionary
+193,Farfetch Limited,FTCH,internet-and-catalog-retail,consumer-discretionary
+194,Vipshop Holdings Limited,VIPS,internet-and-catalog-retail,consumer-discretionary
+195,"JD.com, Inc.",JD,internet-and-catalog-retail,consumer-discretionary
+196,"AutoHome, Inc. ADR",ATHM,internet-and-catalog-retail,consumer-discretionary
+197,Trip.com Group Ltd.,TCOM,internet-and-catalog-retail,consumer-discretionary
+198,"Lands’ End, Inc.",LE,internet-and-catalog-retail,consumer-discretionary
+199,"Stitch Fix, Inc.",SFIX,internet-and-catalog-retail,consumer-discretionary
+200,"Chewy, Inc.",CHWY,internet-and-catalog-retail,consumer-discretionary
+201,Mattel Inc.,MAT,leisure-equipment-and-products,consumer-discretionary
+202,Hasbro Inc.,HAS,leisure-equipment-and-products,consumer-discretionary
+203,"Polaris Industries, Inc.",PII,leisure-equipment-and-products,consumer-discretionary
+204,Big 5 Sporting Goods Corp,BGFV,leisure-equipment-and-products,consumer-discretionary
+205,Callaway Golf Co.,ELY,leisure-equipment-and-products,consumer-discretionary
+206,Marine Products Corporation,MPX,leisure-equipment-and-products,consumer-discretionary
+207,"Sturm, Ruger & Co. Inc.",RGR,leisure-equipment-and-products,consumer-discretionary
+208,Brunswick Corporation,BC,leisure-equipment-and-products,consumer-discretionary
+209,"Escalade, Incorporated",ESCA,leisure-equipment-and-products,consumer-discretionary
+210,"JAKKS Pacific, Inc.",JAKK,leisure-equipment-and-products,consumer-discretionary
+211,Vista Outdoor Inc.,VSTO,leisure-equipment-and-products,consumer-discretionary
+212,"YETI Holdings, Inc.",YETI,leisure-equipment-and-products,consumer-discretionary
+213,"Peloton Interactive, Inc.",PTON,leisure-equipment-and-products,consumer-discretionary
+214,"Malibu Boats, Inc",MBUU,leisure-equipment-and-products,consumer-discretionary
+215,Acushnet Holdings Corp.,GOLF,leisure-equipment-and-products,consumer-discretionary
+216,Nautilus Inc,NLS,leisure-equipment-and-products,consumer-discretionary
+217,Clarus Corporation,CLAR,leisure-equipment-and-products,consumer-discretionary
+218,"MCBC Holdings, Inc.",MCFT,leisure-equipment-and-products,consumer-discretionary
+219,"BRP, Inc.",DOOO,leisure-equipment-and-products,consumer-discretionary
+220,Sportsman's Warehouse Holdings,SPWH,leisure-equipment-and-products,consumer-discretionary
+221,"Smith & Wesson Brands, Inc.",SWBI,leisure-equipment-and-products,consumer-discretionary
+222,"Johnson Outdoors, Inc.",JOUT,leisure-equipment-and-products,consumer-discretionary
+223,"China Lodging Group, Limited",HTHT,leisure-equipment-and-products,consumer-discretionary
+224,"China Lodging Group, Limited",HTHT,leisure-equipment-and-products,consumer-discretionary
+225,"Johnson Outdoors, Inc.",JOUT,leisure-equipment-and-products,consumer-discretionary
+226,"The Interpublic Group of Companies, Inc.",IPG,media,consumer-discretionary
+227,Manchester United PLC,MANU,media,consumer-discretionary
+228,SIRIUS XM Radio Inc.,SIRI,media,consumer-discretionary
+229,Omnicom Group Inc.,OMC,media,consumer-discretionary
+230,Central European Media Enterprises Ltd.,CETV,media,consumer-discretionary
+231,Morningstar Inc.,MORN,media,consumer-discretionary
+232,Comcast Corporation,CMCSA,media,consumer-discretionary
+233,MDC Partners Inc.,MDCA,media,consumer-discretionary
+234,New Media Investment Group Inc,NEWM,media,consumer-discretionary
+235,IMAX Corporation,IMAX,media,consumer-discretionary
+236,World Wrestling Entertainment Inc.,WWE,media,consumer-discretionary
+237,"Altice USA, Inc. Class A",ATUS,media,consumer-discretionary
+238,Charter Communications Inc.,CHTR,media,consumer-discretionary
+239,MSG Networks Inc.,MSGN,media,consumer-discretionary
+240,AMC Networks Inc.,AMCX,media,consumer-discretionary
+241,"AMC Entertainment Holdings, Inc.",AMC,media,consumer-discretionary
+242,"National CineMedia, Inc.",NCMI,media,consumer-discretionary
+243,Fox Corporation,FOXA,media,consumer-discretionary
+244,"Gannett Co., Inc.",GCI,media,consumer-discretionary
+245,Sinclair Broadcast Group Inc.,SBGI,media,consumer-discretionary
+246,"Marchex, Inc.",MCHX,media,consumer-discretionary
+247,Tribune Publishing Company,TPCO,media,consumer-discretionary
+248,"Discovery Communications, Inc.",DISCA,media,consumer-discretionary
+249,The New York Times Company,NYT,media,consumer-discretionary
+250,Cinemark Holdings Inc.,CNK,media,consumer-discretionary
+251,"Nexstar Media Group, Inc.",NXST,media,consumer-discretionary
+252,Gray Television Inc.,GTN,media,consumer-discretionary
+253,Meredith Corp.,MDP,media,consumer-discretionary
+254,Tribune Media Company,TRCO,media,consumer-discretionary
+255,News Corp.,NWSA,media,consumer-discretionary
+256,Lions Gate Entertainment Corp.,LGF-A,media,consumer-discretionary
+257,"Live Nation Entertainment, Inc.",LYV,media,consumer-discretionary
+258,Entravision Communications Corporation,EVC,media,consumer-discretionary
+259,"Cable One, Inc.",CABO,media,consumer-discretionary
+260,ViacomCBS Inc.,VIAC,media,consumer-discretionary
+261,Dish Network Corp.,DISH,media,consumer-discretionary
+262,The E. W. Scripps Company,SSP,media,consumer-discretionary
+263,Entercom Communications Corporation,ETM,media,consumer-discretionary
+264,Madison Square Garden Sports Corp.,MSGS,media,consumer-discretionary
+265,Clear Channel Outdoor,CCO,media,consumer-discretionary
+266,"Townsquare Media, Inc.",TSQ,media,consumer-discretionary
+267,Hemisphere Media Group Inc,HMTV,media,consumer-discretionary
+268,Tencent Music Entertainment Group ADS,TME,media,consumer-discretionary
+269,HUYA Inc.,HUYA,media,consumer-discretionary
+270,"Viacom, Inc.",VIAB,media,consumer-discretionary
+271,Walt Disney Co.,DIS,media,consumer-discretionary
+272,Manchester United PLC,MANU,media,consumer-discretionary
+273,"iQIYI, Inc. Class A ADS",IQ,media,consumer-discretionary
+274,"Loral Space & Communications, Inc.",LORL,media,consumer-discretionary
+275,Eros STX Global Corporation,ESGC,media,consumer-discretionary
+276,Eros STX Global Corporation,ESGC,media,consumer-discretionary
+277,John Wiley & Sons Inc.,JW-A,media,consumer-discretionary
+278,Scholastic Corporation,SCHL,media,consumer-discretionary
+279,Dillard's Inc.,DDS,multiline-retail,consumer-discretionary
+280,Kohl's Corp.,KSS,multiline-retail,consumer-discretionary
+281,Target Corp.,TGT,multiline-retail,consumer-discretionary
+282,"Macy's, Inc.",M,multiline-retail,consumer-discretionary
+283,"J. C. Penney Company, Inc.",JCP,multiline-retail,consumer-discretionary
+284,"Dollar Tree, Inc.",DLTR,multiline-retail,consumer-discretionary
+285,"Burlington Stores, Inc.",BURL,multiline-retail,consumer-discretionary
+286,Nordstrom Inc.,JWN,multiline-retail,consumer-discretionary
+287,Dollar General Corporation,DG,multiline-retail,consumer-discretionary
+288,"Ollie's Bargain Outlet Holdings, Inc.",OLLI,multiline-retail,consumer-discretionary
+289,Big Lots Inc.,BIG,multiline-retail,consumer-discretionary
+290,"Fred's, Inc.",FRED,multiline-retail,consumer-discretionary
+291,"Bed Bath & Beyond, Inc.",BBBY,specialty-retail,consumer-discretionary
+292,Sleep Number Corporation,SNBR,specialty-retail,consumer-discretionary
+293,"Tile Shop Holdings, Inc.",TTS,specialty-retail,consumer-discretionary
+294,"The Container Store Group, Inc.",TCS,specialty-retail,consumer-discretionary
+295,Lithia Motors Inc.,LAD,specialty-retail,consumer-discretionary
+296,AutoNation Inc.,AN,specialty-retail,consumer-discretionary
+297,Tractor Supply Company,TSCO,specialty-retail,consumer-discretionary
+298,GNC Holdings Inc.,GNC,specialty-retail,consumer-discretionary
+299,"Penske Automotive Group, Inc.",PAG,specialty-retail,consumer-discretionary
+300,"Asbury Automotive Group, Inc.",ABG,specialty-retail,consumer-discretionary
+301,Systemax Inc.,SYX,specialty-retail,consumer-discretionary
+302,"Monro, Inc.",MNRO,specialty-retail,consumer-discretionary
+303,Marinemax Inc,HZO,specialty-retail,consumer-discretionary
+304,O'Reilly Automotive Inc.,ORLY,specialty-retail,consumer-discretionary
+305,Rent-A-Center Inc.,RCII,specialty-retail,consumer-discretionary
+306,Haverty Furniture Companies Inc.,HVT,specialty-retail,consumer-discretionary
+307,"Murphy USA, Inc.",MUSA,specialty-retail,consumer-discretionary
+308,"Aaron's, Inc.",AAN,specialty-retail,consumer-discretionary
+309,Group 1 Automotive Inc.,GPI,specialty-retail,consumer-discretionary
+310,Sonic Automotive Inc.,SAH,specialty-retail,consumer-discretionary
+311,"Floor & Decor Holdings, Inc.",FND,specialty-retail,consumer-discretionary
+312,Carvana Co.,CVNA,specialty-retail,consumer-discretionary
+313,XO Group Inc.,XOXO,specialty-retail,consumer-discretionary
+314,"Lumber Liquidators Holdings, Inc.",LL,specialty-retail,consumer-discretionary
+315,Camping World Holdings Inc.,CWH,specialty-retail,consumer-discretionary
+316,Loews Corporation,L,specialty-retail,consumer-discretionary
+317,Medifast Inc.,MED,specialty-retail,consumer-discretionary
+318,"Vitamin Shoppe, Inc.",VSI,specialty-retail,consumer-discretionary
+319,TravelCenters of America Inc.,TA,specialty-retail,consumer-discretionary
+320,"FTD Companies, Inc. ",FTD,specialty-retail,consumer-discretionary
+321,The ODP Corporation,ODP,specialty-retail,consumer-discretionary
+322,Party City Holdco Inc.,PRTY,specialty-retail,consumer-discretionary
+323,Advance Auto Parts Inc.,AAP,specialty-retail,consumer-discretionary
+324,Sally Beauty Holdings Inc.,SBH,specialty-retail,consumer-discretionary
+325,Sequential Brands Group Inc,SQBG,specialty-retail,consumer-discretionary
+326,"America's Car-Mart, Inc.",CRMT,specialty-retail,consumer-discretionary
+327,"The Home Depot, Inc.",HD,specialty-retail,consumer-discretionary
+328,"Barnes & Noble, Inc.",BKS,specialty-retail,consumer-discretionary
+329,Lowe's Companies Inc.,LOW,specialty-retail,consumer-discretionary
+330,"The TJX Companies, Inc.",TJX,specialty-retail,consumer-discretionary
+331,"L Brands, Inc.",LB,specialty-retail,consumer-discretionary
+332,Shoe Carnival Inc.,SCVL,specialty-retail,consumer-discretionary
+333,"The Children's Place Retail Stores, Inc.",PLCE,specialty-retail,consumer-discretionary
+334,Stage Stores Inc.,SSI,specialty-retail,consumer-discretionary
+335,Cato Corp.,CATO,specialty-retail,consumer-discretionary
+336,Ross Stores Inc.,ROST,specialty-retail,consumer-discretionary
+337,Williams-Sonoma Inc.,WSM,specialty-retail,consumer-discretionary
+338,Caleres Inc ,CAL,specialty-retail,consumer-discretionary
+339,"Foot Locker, Inc.",FL,specialty-retail,consumer-discretionary
+340,"Hibbett Sports, Inc.",HIBB,specialty-retail,consumer-discretionary
+341,Buckle Inc.,BKE,specialty-retail,consumer-discretionary
+342,Urban Outfitters Inc.,URBN,specialty-retail,consumer-discretionary
+343,Best Buy Co. Inc.,BBY,specialty-retail,consumer-discretionary
+344,Dick's Sporting Goods Inc.,DKS,specialty-retail,consumer-discretionary
+345,Abercrombie & Fitch Co.,ANF,specialty-retail,consumer-discretionary
+346,Tiffany & Co.,TIF,specialty-retail,consumer-discretionary
+347,Chico's FAS Inc.,CHS,specialty-retail,consumer-discretionary
+348,Gap Inc.,GPS,specialty-retail,consumer-discretionary
+349,"American Eagle Outfitters, Inc.",AEO,specialty-retail,consumer-discretionary
+350,Guess? Inc.,GES,specialty-retail,consumer-discretionary
+351,"Five Below, Inc.",FIVE,specialty-retail,consumer-discretionary
+352,"Tailored Brands, Inc.",TLRD,specialty-retail,consumer-discretionary
+353,Signet Jewelers Limited,SIG,specialty-retail,consumer-discretionary
+354,Express Inc.,EXPR,specialty-retail,consumer-discretionary
+355,"Build-A-Bear Workshop, Inc.",BBW,specialty-retail,consumer-discretionary
+356,"Ulta Beauty, Inc.",ULTA,specialty-retail,consumer-discretionary
+357,"Zumiez, Inc.",ZUMZ,specialty-retail,consumer-discretionary
+358,"Tilly's, Inc.",TLYS,specialty-retail,consumer-discretionary
+359,Genesco Inc.,GCO,specialty-retail,consumer-discretionary
+360,AutoZone Inc.,AZO,specialty-retail,consumer-discretionary
+361,Conns Inc.,CONN,specialty-retail,consumer-discretionary
+362,GameStop Corp.,GME,specialty-retail,consumer-discretionary
+363,Designer Brands Inc.,DBI,specialty-retail,consumer-discretionary
+364,RH,RH,specialty-retail,consumer-discretionary
+365,Ascena Retail Group Inc.,ASNA,specialty-retail,consumer-discretionary
+366,Francesca's Holdings Corporation,FRAN,specialty-retail,consumer-discretionary
+367,CarMax Inc.,KMX,specialty-retail,consumer-discretionary
+368,Levi Strauss & Co.,LEVI,textiles-apparel-and-luxury-goods,consumer-discretionary
+369,V.F. Corporation,VFC,textiles-apparel-and-luxury-goods,consumer-discretionary
+370,"Carter's, Inc.",CRI,textiles-apparel-and-luxury-goods,consumer-discretionary
+371,CROCS Inc.,CROX,textiles-apparel-and-luxury-goods,consumer-discretionary
+372,"Steven Madden, Ltd.",SHOO,textiles-apparel-and-luxury-goods,consumer-discretionary
+373,"Tapestry, Inc.",TPR,textiles-apparel-and-luxury-goods,consumer-discretionary
+374,Polo Ralph Lauren Corp.,RL,textiles-apparel-and-luxury-goods,consumer-discretionary
+375,Gildan Activewear Inc.,GIL,textiles-apparel-and-luxury-goods,consumer-discretionary
+376,Deckers Outdoor Corp.,DECK,textiles-apparel-and-luxury-goods,consumer-discretionary
+377,Skechers USA Inc.,SKX,textiles-apparel-and-luxury-goods,consumer-discretionary
+378,Columbia Sportswear Company,COLM,textiles-apparel-and-luxury-goods,consumer-discretionary
+379,"Under Armour, Inc.",UAA,textiles-apparel-and-luxury-goods,consumer-discretionary
+380,Capri Holdings Limited,CPRI,textiles-apparel-and-luxury-goods,consumer-discretionary
+381,Wolverine World Wide Inc.,WWW,textiles-apparel-and-luxury-goods,consumer-discretionary
+382,Hanesbrands Inc.,HBI,textiles-apparel-and-luxury-goods,consumer-discretionary
+383,"Canada Goose Holdings, Inc.",GOOS,textiles-apparel-and-luxury-goods,consumer-discretionary
+384,"Fossil, Inc.",FOSL,textiles-apparel-and-luxury-goods,consumer-discretionary
+385,"Iconix Brand Group, Inc.",ICON,textiles-apparel-and-luxury-goods,consumer-discretionary
+386,"Movado Group, Inc.",MOV,textiles-apparel-and-luxury-goods,consumer-discretionary
+387,Citi Trends Inc,CTRN,textiles-apparel-and-luxury-goods,consumer-discretionary
+388,"J. Jill Group, Inc.",JILL,textiles-apparel-and-luxury-goods,consumer-discretionary
+389,PVH Corp.,PVH,textiles-apparel-and-luxury-goods,consumer-discretionary
+390,The Michaels Companies Inc,MIK,textiles-apparel-and-luxury-goods,consumer-discretionary
+391,Culp Inc.,CULP,textiles-apparel-and-luxury-goods,consumer-discretionary
+392,"G-III Apparel Group, Ltd.",GIII,textiles-apparel-and-luxury-goods,consumer-discretionary
+393,"Vera Bradley, Inc.",VRA,textiles-apparel-and-luxury-goods,consumer-discretionary
+394,Oxford Industries Inc.,OXM,textiles-apparel-and-luxury-goods,consumer-discretionary
+395,Lululemon Athletica Inc.,LULU,textiles-apparel-and-luxury-goods,consumer-discretionary
+396,Apex Global Brands Inc.,APEX,textiles-apparel-and-luxury-goods,consumer-discretionary
+397,Nike Inc.,NKE,textiles-apparel-and-luxury-goods,consumer-discretionary
+398,"Pepsico, Inc.",PEP,beverages,consumer-staples
+399,Constellation Brands Inc.,STZ,beverages,consumer-staples
+400,The Coca-Cola Company,KO,beverages,consumer-staples
+401,Boston Beer Co. Inc.,SAM,beverages,consumer-staples
+402,Coca-Cola European Partners PLC,CCEP,beverages,consumer-staples
+403,Keurig Dr Pepper Inc.,KDP,beverages,consumer-staples
+404,Molson Coors Brewing Company,TAP,beverages,consumer-staples
+405,"MGP Ingredients, Inc.",MGPI,beverages,consumer-staples
+406,Anheuser-Busch Inbev SA/NV ADR,BUD,beverages,consumer-staples
+407,"Coca-Cola Consolidated, Inc.",COKE,beverages,consumer-staples
+408,"Craft Brew Alliance, Inc.",BREW,beverages,consumer-staples
+409,Monster Beverage Corporation,MNST,beverages,consumer-staples
+410,"Celsius Holdings, Inc.",CELH,beverages,consumer-staples
+411,National Beverage Corp.,FIZZ,beverages,consumer-staples
+412,"Conagra Brands, Inc.",CAG,food-products,consumer-staples
+413,Landec Corporation,LNDC,food-products,consumer-staples
+414,"John B. Sanfilippo & Son, Inc.",JBSS,food-products,consumer-staples
+415,Bunge Limited,BG,food-products,consumer-staples
+416,Fresh Del Monte Produce Inc.,FDP,food-products,consumer-staples
+417,Pilgrim's Corp.,PPC,food-products,consumer-staples
+418,Kellogg Company,K,food-products,consumer-staples
+419,The Kraft Heinz Company,KHC,food-products,consumer-staples
+420,Sunopta Inc ,STKL,food-products,consumer-staples
+421,Archer Daniels Midland Company,ADM,food-products,consumer-staples
+422,Corn Products International Inc.,INGR,food-products,consumer-staples
+423,"Mondelez International, Inc.",MDLZ,food-products,consumer-staples
+424,"Freshpet, Inc.",FRPT,food-products,consumer-staples
+425,Darling Ingredients Inc.,DAR,food-products,consumer-staples
+426,Lancaster Colony Corporation,LANC,food-products,consumer-staples
+427,"Treehouse Foods, Inc.",THS,food-products,consumer-staples
+428,Nomad Foods Ltd.,NOMD,food-products,consumer-staples
+429,"Flowers Foods, Inc.",FLO,food-products,consumer-staples
+430,J&J Snack Foods Corp.,JJSF,food-products,consumer-staples
+431,B&G Foods Inc.,BGS,food-products,consumer-staples
+432,Farmer Brothers Company,FARM,food-products,consumer-staples
+433,Hostess Brands Inc,TWNK,food-products,consumer-staples
+434,Hershey Co.,HSY,food-products,consumer-staples
+435,"The Hain Celestial Group, Inc.",HAIN,food-products,consumer-staples
+436,"Beyond Meat, Inc.",BYND,food-products,consumer-staples
+437,Tyson Foods Inc.,TSN,food-products,consumer-staples
+438,Dean Foods Company,DFODQ,food-products,consumer-staples
+439,"Post Holdings, Inc.",POST,food-products,consumer-staples
+440,The J. M. Smucker Company,SJM,food-products,consumer-staples
+441,Hormel Foods Corp.,HRL,food-products,consumer-staples
+442,Campbell Soup Co.,CPB,food-products,consumer-staples
+443,"Cal-Maine Foods, Inc.",CALM,food-products,consumer-staples
+444,"General Mills, Inc.",GIS,food-products,consumer-staples
+445,"Sanderson Farms, Inc.",SAFM,food-products,consumer-staples
+446,Calavo Growers Inc.,CVGW,food-products,consumer-staples
+447,SUPERVALU Inc.,SVU,food-and-staples-retailing,consumer-staples
+448,Walgreens Boots Alliance,WBA,food-and-staples-retailing,consumer-staples
+449,The Chef's Warehouse Inc,CHEF,food-and-staples-retailing,consumer-staples
+450,"Sprouts Farmers Market, Inc.",SFM,food-and-staples-retailing,consumer-staples
+451,PriceSmart Inc.,PSMT,food-and-staples-retailing,consumer-staples
+452,Sysco Corp.,SYY,food-and-staples-retailing,consumer-staples
+453,"The Andersons, Inc.",ANDE,food-and-staples-retailing,consumer-staples
+454,Natural Health Trends Corp.,NHTC,food-and-staples-retailing,consumer-staples
+455,Performance Food Group Co.,PFGC,food-and-staples-retailing,consumer-staples
+456,CVS Health Corporation,CVS,food-and-staples-retailing,consumer-staples
+457,Grocery Outlet Holding Corp.,GO,food-and-staples-retailing,consumer-staples
+458,Spartan Stores Inc.,SPTN,food-and-staples-retailing,consumer-staples
+459,"Smart & Final Stores, Inc.",SFS,food-and-staples-retailing,consumer-staples
+460,Wal-Mart Stores Inc.,WMT,food-and-staples-retailing,consumer-staples
+461,"BJ's Wholesale Club Holdings, Inc.",BJ,food-and-staples-retailing,consumer-staples
+462,"Natural Grocers by Vitamin Cottage, Inc.",NGVC,food-and-staples-retailing,consumer-staples
+463,The Kroger Co.,KR,food-and-staples-retailing,consumer-staples
+464,Casey's General Stores Inc.,CASY,food-and-staples-retailing,consumer-staples
+465,"United Natural Foods, Inc.",UNFI,food-and-staples-retailing,consumer-staples
+466,Ingles Markets Inc.,IMKTA,food-and-staples-retailing,consumer-staples
+467,Costco Wholesale Corporation,COST,food-and-staples-retailing,consumer-staples
+468,Rite Aid Corp.,RAD,food-and-staples-retailing,consumer-staples
+469,Procter & Gamble Co.,PG,household-and-personal-products,consumer-staples
+470,WD-40 Company,WDFC,household-and-personal-products,consumer-staples
+471,USANA Health Sciences Inc.,USNA,household-and-personal-products,consumer-staples
+472,Kimberly-Clark Corporation,KMB,household-and-personal-products,consumer-staples
+473,Inter Parfums Inc.,IPAR,household-and-personal-products,consumer-staples
+474,Church & Dwight Co. Inc.,CHD,household-and-personal-products,consumer-staples
+475,Avon Products Inc.,AVP,household-and-personal-products,consumer-staples
+476,Colgate-Palmolive Co.,CL,household-and-personal-products,consumer-staples
+477,Estee Lauder Companies Inc.,EL,household-and-personal-products,consumer-staples
+478,Clorox Corporation,CLX,household-and-personal-products,consumer-staples
+479,Nu Skin Enterprises Inc.,NUS,household-and-personal-products,consumer-staples
+480,"Prestige Brands Holdings, Inc.",PBH,household-and-personal-products,consumer-staples
+481,Herbalife Ltd.,HLF,household-and-personal-products,consumer-staples
+482,Coty Inc.,COTY,household-and-personal-products,consumer-staples
+483,Energizer Holdings Inc.,ENR,household-and-personal-products,consumer-staples
+484,"Spectrum Brands Holdings, Inc.",SPB,household-and-personal-products,consumer-staples
+485,Central Garden & Pet Co.,CENT,household-and-personal-products,consumer-staples
+486,Edgewell Personal Care Co,EPC,personal-products,consumer-staples
+487,"BellRing Brands, Inc.",BRBR,personal-products,consumer-staples
+488,"Philip Morris International, Inc.",PM,tobacco,consumer-staples
+489,Altria Group Inc.,MO,tobacco,consumer-staples
+490,Vector Group Ltd.,VGR,tobacco,consumer-staples
+491,"22nd Century Group, Inc.",XXII,tobacco,consumer-staples
+492,Universal Corp.,UVV,tobacco,consumer-staples
+493,Ferrellgas Partners LP,FGP,energy-equipment-and-services,energy
+494,Schlumberger Limited,SLB,energy-equipment-and-services,energy
+495,Halliburton Company,HAL,energy-equipment-and-services,energy
+496,Baker Hughes Company,BKR,energy-equipment-and-services,energy
+497,Core Laboratories NV,CLB,energy-equipment-and-services,energy
+498,TechnipFMC plc,FTI,energy-equipment-and-services,energy
+499,"Helix Energy Solutions Group, Inc.",HLX,energy-equipment-and-services,energy
+500,Patterson-UTI Energy Inc.,PTEN,energy-equipment-and-services,energy
+501,"Superior Energy Services, Inc.",SPNX,energy-equipment-and-services,energy
+502,Weatherford International Ltd.,WFT,energy-equipment-and-services,energy
+503,"National Oilwell Varco, Inc.",NOV,energy-equipment-and-services,energy
+504,Pioneer Drilling Co.,PES,energy-equipment-and-services,energy
+505,Western Gas Partners LP,WES-Defunct,energy-equipment-and-services,energy
+506,Rowan Companies Inc.,RDC,energy-equipment-and-services,energy
+507,RPC Inc.,RES,energy-equipment-and-services,energy
+508,"Oceaneering International, Inc.",OII,energy-equipment-and-services,energy
+509,Noble Corp.,NE,energy-equipment-and-services,energy
+510,"Hornbeck Offshore Services, Inc.",HOS,energy-equipment-and-services,energy
+511,TC Energy Corp,TRP,energy-equipment-and-services,energy
+512,Oil States International Inc.,OIS,energy-equipment-and-services,energy
+513,"Dril-Quip, Inc.",DRQ,energy-equipment-and-services,energy
+514,"Aspen Aerogels, Inc.",ASPN,energy-equipment-and-services,energy
+515,"Spectra Energy Partners, LP",SEP,energy-equipment-and-services,energy
+516,Enbridge Energy Partners LP,EEP,energy-equipment-and-services,energy
+517,Seacor Holdings Inc.,CKH,energy-equipment-and-services,energy
+518,Magellan Midstream Partners LP,MMP,energy-equipment-and-services,energy
+519,Diamond Offshore Drilling Inc.,DO,energy-equipment-and-services,energy
+520,Transocean Ltd.,RIG,energy-equipment-and-services,energy
+521,"Plains All American Pipeline, L.P.",PAA,energy-equipment-and-services,energy
+522,Parker Drilling Co.,PKD,energy-equipment-and-services,energy
+523,ProPetro Holding Corp.,PUMP,energy-equipment-and-services,energy
+524,McDermott International Inc.,MDR,energy-equipment-and-services,energy
+525,TETRA Technologies Inc.,TTI,energy-equipment-and-services,energy
+526,Frank's International N.V.,FI,energy-equipment-and-services,energy
+527,"Independence Contract Drilling, Inc.",ICD,energy-equipment-and-services,energy
+528,Nabors Industries Ltd.,NBR,energy-equipment-and-services,energy
+529,Newpark Resources Inc.,NR,energy-equipment-and-services,energy
+530,NexTier Oilfield Solutions Inc.,NEX,energy-equipment-and-services,energy
+531,Valaris PLC ,VAL,energy-equipment-and-services,energy
+532,Covia Holdings Corporation,CVIA,energy-equipment-and-services,energy
+533,Energy Transfer LP,ET,energy-equipment-and-services,energy
+534,Matrix Service Co.,MTRX,energy-equipment-and-services,energy
+535,Tenaris S.A. ADR,TS,energy-equipment-and-services,energy
+536,NuStar Energy L.P.,NS,energy-equipment-and-services,energy
+537,"Bristow Group, Inc.",BRS,energy-equipment-and-services,energy
+538,"RigNet, Inc.",RNET,energy-equipment-and-services,energy
+539,"Forum Energy Technologies, Inc.",FET,energy-equipment-and-services,energy
+540,AmeriGas Partners LP,APU,energy-equipment-and-services,energy
+541,Unit Corp.,UNT,energy-equipment-and-services,energy
+542,Suburban Propane Partners LP,SPH,energy-equipment-and-services,energy
+543,CARBO Ceramics Inc.,CRRT,energy-equipment-and-services,energy
+544,"Natural Gas Services Group, Inc.",NGS,energy-equipment-and-services,energy
+545,Geospace Technologies Corp,GEOS,energy-equipment-and-services,energy
+546,Helmerich & Payne Inc.,HP,energy-equipment-and-services,energy
+547,Ferrellgas Partners LP,FGP,energy-equipment-and-services,energy
+548,"Kinder Morgan, Inc.",KMI,oil-gas-and-consumable-fuels,energy
+549,"CVR Refining, LP",CVRR,oil-gas-and-consumable-fuels,energy
+550,Valero Energy Corp.,VLO,oil-gas-and-consumable-fuels,energy
+551,EQT Corporation,EQT,oil-gas-and-consumable-fuels,energy
+552,"EQT Midstream Partners, LP",EQM,oil-gas-and-consumable-fuels,energy
+553,Cloud Peak Energy Inc.,CLD,oil-gas-and-consumable-fuels,energy
+554,Alliance Resource Partners LP,ARLP,oil-gas-and-consumable-fuels,energy
+555,"Pacific Ethanol, Inc.",PEIX,oil-gas-and-consumable-fuels,energy
+556,Crestwood Equity Partners LP,CEQP,oil-gas-and-consumable-fuels,energy
+557,Anadarko Petroleum Corporation,APC,oil-gas-and-consumable-fuels,energy
+558,Matador Resources Company,MTDR,oil-gas-and-consumable-fuels,energy
+559,"Concho Resources, Inc.",CXO,oil-gas-and-consumable-fuels,energy
+560,"Noble Energy, Inc.",NBL,oil-gas-and-consumable-fuels,energy
+561,Enterprise Products Partners LP,EPD,oil-gas-and-consumable-fuels,energy
+562,Hess Corporation,HES,oil-gas-and-consumable-fuels,energy
+563,"Tallgrass Energy, LP.",TGE,oil-gas-and-consumable-fuels,energy
+564,Suncor Energy Inc.,SU,oil-gas-and-consumable-fuels,energy
+565,Whiting Petroleum Corp.,WLL,oil-gas-and-consumable-fuels,energy
+566,Ovintiv Inc.,OVV,oil-gas-and-consumable-fuels,energy
+567,"Parsley Energy, Inc.",PE,oil-gas-and-consumable-fuels,energy
+568,Antero Resources Corporation,AR,oil-gas-and-consumable-fuels,energy
+569,Newfield Exploration Co.,NFX,oil-gas-and-consumable-fuels,energy
+570,"QEP Resources, Inc.",QEP,oil-gas-and-consumable-fuels,energy
+571,ConocoPhillips,COP,oil-gas-and-consumable-fuels,energy
+572,CONSOL Energy Inc.,CNX,oil-gas-and-consumable-fuels,energy
+573,PBF Energy Inc.,PBF,oil-gas-and-consumable-fuels,energy
+574,Sanchez Energy Corporation,SN,oil-gas-and-consumable-fuels,energy
+575,Cenovus Energy Inc.,CVE,oil-gas-and-consumable-fuels,energy
+576,Devon Energy Corporation,DVN,oil-gas-and-consumable-fuels,energy
+577,Range Resources Corporation,RRC,oil-gas-and-consumable-fuels,energy
+578,SM Energy Company,SM,oil-gas-and-consumable-fuels,energy
+579,Southwestern Energy Co.,SWN,oil-gas-and-consumable-fuels,energy
+580,Cabot Oil & Gas Corporation,COG,oil-gas-and-consumable-fuels,energy
+581,World Fuel Services Corp.,INT,oil-gas-and-consumable-fuels,energy
+582,California Resources Corporation,CRC,oil-gas-and-consumable-fuels,energy
+583,Exxon Mobil Corporation,XOM,oil-gas-and-consumable-fuels,energy
+584,Chevron Corporation,CVX,oil-gas-and-consumable-fuels,energy
+585,Phillips 66,PSX,oil-gas-and-consumable-fuels,energy
+586,Phillips 66 Partners LP,PSXP,oil-gas-and-consumable-fuels,energy
+587,Imperial Oil Ltd.,IMO,oil-gas-and-consumable-fuels,energy
+588,Marathon Petroleum Corporation,MPC,oil-gas-and-consumable-fuels,energy
+589,MPLX LP,MPLX,oil-gas-and-consumable-fuels,energy
+590,"Williams Companies, Inc.",WMB,oil-gas-and-consumable-fuels,energy
+591,"Diamondback Energy, Inc.",FANG,oil-gas-and-consumable-fuels,energy
+592,"WPX Energy, Inc.",WPX,oil-gas-and-consumable-fuels,energy
+593,Resolute Energy Corporation,REN,oil-gas-and-consumable-fuels,energy
+594,Carrizo Oil & Gas Inc.,CRZO,oil-gas-and-consumable-fuels,energy
+595,"Centennial Resource Development, Inc.",CDEV,oil-gas-and-consumable-fuels,energy
+596,"Plains GP Holdings, L.P.",PAGP,oil-gas-and-consumable-fuels,energy
+597,"Gran Tierra Energy, Inc.",GTE,oil-gas-and-consumable-fuels,energy
+598,Baytex Energy Corp.,BTE,oil-gas-and-consumable-fuels,energy
+599,Emerge Energy Services LP ,EMES,oil-gas-and-consumable-fuels,energy
+600,Callon Petroleum Company,CPE,oil-gas-and-consumable-fuels,energy
+601,Energen Corp.,EGN,oil-gas-and-consumable-fuels,energy
+602,"Jones Energy, Inc.",JONE,oil-gas-and-consumable-fuels,energy
+603,Cameco Corp.,CCJ,oil-gas-and-consumable-fuels,energy
+604,Ardmore Shipping Corporation,ASC,oil-gas-and-consumable-fuels,energy
+605,Holly Energy Partners L.P,HEP,oil-gas-and-consumable-fuels,energy
+606,Andeavor Logistics LP,ANDX,oil-gas-and-consumable-fuels,energy
+607,Marathon Oil Corporation,MRO,oil-gas-and-consumable-fuels,energy
+608,Apache Corp.,APA,oil-gas-and-consumable-fuels,energy
+609,Pioneer Natural Resources Co.,PXD,oil-gas-and-consumable-fuels,energy
+610,Cimarex Energy Co.,XEC,oil-gas-and-consumable-fuels,energy
+611,SRC Energy Inc,SRCI,oil-gas-and-consumable-fuels,energy
+612,PDC Energy,PDCE,oil-gas-and-consumable-fuels,energy
+613,W&T Offshore Inc.,WTI,oil-gas-and-consumable-fuels,energy
+614,Comstock Resources Inc.,CRK,oil-gas-and-consumable-fuels,energy
+615,Delek US Holdings Inc.,DK,oil-gas-and-consumable-fuels,energy
+616,"Talos Energy, Inc.",TALO,oil-gas-and-consumable-fuels,energy
+617,"Laredo Petroleum Holdings, Inc.",LPI,oil-gas-and-consumable-fuels,energy
+618,Halcón Resources Corp.,HK,oil-gas-and-consumable-fuels,energy
+619,"Green Plains Renewable Energy, Inc.",GPRE,oil-gas-and-consumable-fuels,energy
+620,EP Energy Corporation,EPE,oil-gas-and-consumable-fuels,energy
+621,"DCP Midstream, LP",DCP,oil-gas-and-consumable-fuels,energy
+622,"Delek Logistics Partners, LP",DKL,oil-gas-and-consumable-fuels,energy
+623,Denbury Resources Inc.,DNR,oil-gas-and-consumable-fuels,energy
+624,Scorpio Tankers Inc.,STNG,oil-gas-and-consumable-fuels,energy
+625,HollyFrontier Corporation,HFC,oil-gas-and-consumable-fuels,energy
+626,Murphy Oil Corporation,MUR,oil-gas-and-consumable-fuels,energy
+627,Targa Resources Corp.,TRGP,oil-gas-and-consumable-fuels,energy
+628,Natural Resource Partners LP,NRP,oil-gas-and-consumable-fuels,energy
+629,Genesis Energy LP,GEL,oil-gas-and-consumable-fuels,energy
+630,Global Partners LP,GLP,oil-gas-and-consumable-fuels,energy
+631,Continental Resources Inc.,CLR,oil-gas-and-consumable-fuels,energy
+632,"EOG Resources, Inc.",EOG,oil-gas-and-consumable-fuels,energy
+633,Clean Energy Fuels Corp.,CLNE,oil-gas-and-consumable-fuels,energy
+634,Montage Resources Corporation,MR,oil-gas-and-consumable-fuels,energy
+635,"Renewable Energy Group, Inc.",REGI,oil-gas-and-consumable-fuels,energy
+636,SemGroup Corporation,SEMG,oil-gas-and-consumable-fuels,energy
+637,"Northern Oil and Gas, Inc.",NOG,oil-gas-and-consumable-fuels,energy
+638,"Cheniere Energy, Inc.",LNG,oil-gas-and-consumable-fuels,energy
+639,Calumet Specialty Products Partners LP,CLMT,oil-gas-and-consumable-fuels,energy
+640,Cheniere Energy Partners LP.,CQP,oil-gas-and-consumable-fuels,energy
+641,Kosmos Energy Ltd.,KOS,oil-gas-and-consumable-fuels,energy
+642,HighPoint Resources Corporation,HPR,oil-gas-and-consumable-fuels,energy
+643,Occidental Petroleum Corporation,OXY,oil-gas-and-consumable-fuels,energy
+644,"DHT Holdings, Inc.",DHT,oil-gas-and-consumable-fuels,energy
+645,NGL Energy Partners LP,NGL,oil-gas-and-consumable-fuels,energy
+646,"Western Midstream Partners, LP",WES,oil-gas-and-consumable-fuels,energy
+647,Oasis Petroleum Inc.,OAS,oil-gas-and-consumable-fuels,energy
+648,GasLog LP.,GLOG,oil-gas-and-consumable-fuels,energy
+649,TC Pipelines LP,TCP,oil-gas-and-consumable-fuels,energy
+650,Teekay Corporation,TK,oil-gas-and-consumable-fuels,energy
+651,Ship Finance International Limited,SFL,oil-gas-and-consumable-fuels,energy
+652,Teekay Tankers Ltd.,TNK,oil-gas-and-consumable-fuels,energy
+653,Nordic American Tankers Limited,NAT,oil-gas-and-consumable-fuels,energy
+654,"Approach Resources, Inc.",AREX,oil-gas-and-consumable-fuels,energy
+655,SeaDrill Limited,SDRL,oil-gas-and-consumable-fuels,energy
+656,Golar LNG Ltd.,GLNG,oil-gas-and-consumable-fuels,energy
+657,TORM plc,TRMD,oil-gas-and-consumable-fuels,energy
+658,Gulfport Energy Corp.,GPOR,oil-gas-and-consumable-fuels,energy
+659,Abraxas Petroleum Corp.,AXAS,oil-gas-and-consumable-fuels,energy
+660,Euronav NV,EURN,oil-gas-and-consumable-fuels,energy
+661,"BlackRock, Inc.",BLK,capital-markets,financials
+662,"The Goldman Sachs Group, Inc.",GS,capital-markets,financials
+663,Morgan Stanley,MS,capital-markets,financials
+664,Charles Schwab Corp.,SCHW,capital-markets,financials
+665,The Bank of New York Mellon Corporation,BK,capital-markets,financials
+666,State Street Corp.,STT,capital-markets,financials
+667,Northern Trust Corporation,NTRS,capital-markets,financials
+668,Evercore Partners Inc.,EVR,capital-markets,financials
+669,"Legg Mason, Inc.",LM,capital-markets,financials
+670,SEI Investments Co.,SEIC,capital-markets,financials
+671,Cohen & Steers Inc.,CNS,capital-markets,financials
+672,Affiliated Managers Group Inc.,AMG,capital-markets,financials
+673,TD Ameritrade Holding Corporation,AMTD,capital-markets,financials
+674,MOELIS AND COMPANY,MC,capital-markets,financials
+675,Franklin Resources Inc.,BEN,capital-markets,financials
+676,Waddell & Reed Financial Inc.,WDR,capital-markets,financials
+677,Invesco Ltd.,IVZ,capital-markets,financials
+678,Cowen Inc.,COWN,capital-markets,financials
+679,Artisan Partners Asset Management Inc.,APAM,capital-markets,financials
+680,HFF INC,HF,capital-markets,financials
+681,Stifel Financial Corp.,SF,capital-markets,financials
+682,Blackstone Group,BX,capital-markets,financials
+683,BGC PARTNERS INC.,BGCP,capital-markets,financials
+684,Tradeweb Markets Inc.,TW,capital-markets,financials
+685,Ameriprise Financial Inc.,AMP,capital-markets,financials
+686,"Raymond James Financial, Inc.",RJF,capital-markets,financials
+687,"T. Rowe Price Group, Inc.",TROW,capital-markets,financials
+688,Lazard Ltd.,LAZ,capital-markets,financials
+689,The Carlyle Group Inc.,CG,capital-markets,financials
+690,"Federated Hermes, Inc.",FHI,capital-markets,financials
+691,LPL Financial Holdings Inc.,LPLA,capital-markets,financials
+692,"Houlihan Lokey, Inc.",HLI,capital-markets,financials
+693,WisdomTree Investments Inc.,WETF,capital-markets,financials
+694,Kohlberg Kravis Roberts & Co.,KKR,capital-markets,financials
+695,Piper Sandler Companies,PIPR,capital-markets,financials
+696,"Greenhill & Co., Inc.",GHL,capital-markets,financials
+697,Arlington Asset Investment Corp,AI,capital-markets,financials
+698,"Hamilton Lane, Inc. Class A",HLNE,capital-markets,financials
+699,Main Street Capital Corporation,MAIN,capital-markets,financials
+700,"Safeguard Scientifics, Inc.",SFE,capital-markets,financials
+701,SuRo Capital Corp.,SSSS,capital-markets,financials
+702,Ladenburg Thalmann Financial Services,LTS,capital-markets,financials
+703," Sculptor Capital Management, Inc",SCU,capital-markets,financials
+704,Prospect Capital Corporation,PSEC,capital-markets,financials
+705, Oaktree Specialty Lending Corporation,OCSL,capital-markets,financials
+706,PennantPark Investment Corporation,PNNT,capital-markets,financials
+707,Eaton Vance Corp.,EV,capital-markets,financials
+708,StoneX Group Inc.,SNEX,capital-markets,financials
+709,Wells Fargo & Company,WFC,commercial-banks,financials
+710,PNC Financial Services Group Inc.,PNC,commercial-banks,financials
+711,U.S. Bancorp,USB,commercial-banks,financials
+712,"SunTrust Banks, Inc.",STI,commercial-banks,financials
+713,"Home Bancshares, Inc.",HOMB,commercial-banks,financials
+714,Truist Financial Corp.,TFC,commercial-banks,financials
+715,CIT Group Inc (DEL),CIT,commercial-banks,financials
+716,"Citizens Financial Group, Inc.",CFG,commercial-banks,financials
+717,Comerica Incorporated,CMA,commercial-banks,financials
+718,"FCB Financial Holdings, Inc.",FCB,commercial-banks,financials
+719,Community Trust Bancorp Inc.,CTBI,commercial-banks,financials
+720,BOK Financial Corp.,BOKF,commercial-banks,financials
+721,Huntington Bancshares Incorporated,HBAN,commercial-banks,financials
+722,S&T Bancorp Inc.,STBA,commercial-banks,financials
+723,City Holding Co.,CHCO,commercial-banks,financials
+724,Lakeland Financial Corp.,LKFN,commercial-banks,financials
+725,Park National Corp.,PRK,commercial-banks,financials
+726,E*TRADE Financial Corporation,ETFC,consumer-finance,financials
+727,Ally Financial Inc.,ALLY,consumer-finance,financials
+728,Synchrony Financial,SYF,consumer-finance,financials
+729,"Interactive Brokers Group, Inc.",IBKR,consumer-finance,financials
+730,Navient Corporation,NAVI,consumer-finance,financials
+731,"FirstCash, Inc.",FCFS,consumer-finance,financials
+732,Discover Financial Services,DFS,consumer-finance,financials
+733,SLM Corporation,SLM,consumer-finance,financials
+734,World Acceptance Corp.,WRLD,consumer-finance,financials
+735,Capital One Financial Corp.,COF,consumer-finance,financials
+736,American Express Company,AXP,consumer-finance,financials
+737,Credit Acceptance Corporation,CACC,consumer-finance,financials
+738,Regional Management Corp.,RM,consumer-finance,financials
+739,"Encore Capital Group, Inc.",ECPG,consumer-finance,financials
+740,Green Dot Corporation,GDOT,consumer-finance,financials
+741,Portfolio Recovery Associates Inc.,PRAA,consumer-finance,financials
+742,FLY Leasing Limited,FLY,consumer-finance,financials
+743,EZCORP Inc.,EZPW,consumer-finance,financials
+744,JPMorgan Chase & Co.,JPM,diversified-financial-services,financials
+745,"Citigroup, Inc.",C,diversified-financial-services,financials
+746,Bank of America Corporation,BAC,diversified-financial-services,financials
+747,Nasdaq OMX Group Inc.,NDAQ,diversified-financial-services,financials
+748,S&P Global Inc,SPGI,diversified-financial-services,financials
+749,MSCI Inc.,MSCI,diversified-financial-services,financials
+750,CME Group Inc.,CME,diversified-financial-services,financials
+751,Compass Diversified Holdings,CODI,diversified-financial-services,financials
+752,Moody's Corp.,MCO,diversified-financial-services,financials
+753,"IntercontinentalExchange, Inc.",ICE,diversified-financial-services,financials
+754,"Cboe Global Markets, Inc.",CBOE,diversified-financial-services,financials
+755,Texas Pacific Land Trust,TPL,diversified-financial-services,financials
+756,LendingClub Corp.,LC,diversified-financial-services,financials
+757,"Voya Financial, Inc.",VOYA,diversified-financial-services,financials
+758,FGL Holdings,FG,diversified-financial-services,financials
+759,PICO Holdings Inc.,PICO,diversified-financial-services,financials
+760,"Berkshire Hathaway, Inc.",BRK-B,diversified-financial-services,financials
+761,"On Deck Capital, Inc.",ONDK,diversified-financial-services,financials
+762,"A-Mark Precious Metals, Inc.",AMRK,diversified-financial-services,financials
+763,Progressive Corp.,PGR,insurance,financials
+764,Travelers Companies Inc,TRV,insurance,financials
+765,W.R. Berkley Corporation,WRB,insurance,financials
+766,Globe Life Inc.,GL,insurance,financials
+767,Stewart Information Services Corporation,STC,insurance,financials
+768,RLI Corp.,RLI,insurance,financials
+769,First American Corporation (The),FAF,insurance,financials
+770,"eHealth, Inc.",EHTH,insurance,financials
+771,Brown & Brown Inc.,BRO,insurance,financials
+772,Principal Financial Group Inc.,PFG,insurance,financials
+773,AFLAC Inc.,AFL,insurance,financials
+774,Unum Group,UNM,insurance,financials
+775,Chubb Limited,CB,insurance,financials
+776,RenaissanceRe Holdings Ltd.,RNR,insurance,financials
+777,"The Hanover Insurance Group, Inc.",THG,insurance,financials
+778,"Amerisafe, Inc.",AMSF,insurance,financials
+779,Axis Capital Holdings Limited,AXS,insurance,financials
+780,"Marsh & McLennan Companies, Inc.",MMC,insurance,financials
+781,Willis Towers Watson Public Limited Company,WLTW,insurance,financials
+782,Arthur J Gallagher & Co.,AJG,insurance,financials
+783,American Equity Investment Life Holding Co. ,AEL,insurance,financials
+784,"Trupanion, Inc.",TRUP,insurance,financials
+785,Erie Indemnity Co.,ERIE,insurance,financials
+786,Aon Corporation,AON,insurance,financials
+787,CNA Financial Corporation,CNA,insurance,financials
+788,Assurant Inc.,AIZ,insurance,financials
+789,"CNO Financial Group, Inc.",CNO,insurance,financials
+790,"Heritage Insurance Holdings, Inc.",HRTG,insurance,financials
+791,Kemper Corporation,KMPR,insurance,financials
+792,Horace Mann Educators Corp.,HMN,insurance,financials
+793,"Prudential Financial, Inc.",PRU,insurance,financials
+794,Mercury General Corporation,MCY,insurance,financials
+795,"MetLife, Inc.",MET,insurance,financials
+796,Genworth Financial Inc.,GNW,insurance,financials
+797,Lincoln National Corp.,LNC,insurance,financials
+798,"Fidelity National Financial, Inc.",FNF,insurance,financials
+799,"Primerica, Inc. ",PRI,insurance,financials
+800,Federated National Holding Company,FNHC,insurance,financials
+801,Safety Insurance Group Inc.,SAFT,insurance,financials
+802,The Allstate Corporation,ALL,insurance,financials
+803,State Auto Financial Corp.,STFC,insurance,financials
+804,ProAssurance Corporation,PRA,insurance,financials
+805,"HCI Group, Inc.",HCI,insurance,financials
+806,FBL Financial Group Inc.,FFG,insurance,financials
+807,"Reinsurance Group of America, Incorporated",RGA,insurance,financials
+808,United Insurance Holdings Corp.,UIHC,insurance,financials
+809,Lemonade Inc.,LMND,insurance,financials
+810,"Maiden Holdings, Ltd.",MHLD,insurance,financials
+811,"AmTrust Financial Services, Inc.",AFSI,insurance,financials
+812,The St. Joe Company,JOE,real-estate-development,financials
+813,"CBRE Group, Inc.",CBRE,real-estate-development,financials
+814,Altisource Portfolio Solutions S.A.,ASPS,real-estate-development,financials
+815,Jones Lang Lasalle Inc.,JLL,real-estate-development,financials
+816,"RE/MAX Holdings, Inc.",RMAX,real-estate-development,financials
+817,"Marcus & Millichap, Inc.",MMI,real-estate-development,financials
+818,The Howard Hughes Corporation,HHC,real-estate-development,financials
+819,The We Company,WE,real-estate-development,financials
+820,Ocwen Financial Corporation,OCN,thrifts-and-mortgage-finance,financials
+821,"CoreLogic, Inc.",CLGX,thrifts-and-mortgage-finance,financials
+822,"Dime Community Bancshares, Inc.",DCOM,thrifts-and-mortgage-finance,financials
+823,"Walker & Dunlop, Inc.",WD,thrifts-and-mortgage-finance,financials
+824,"Axos Financial, Inc",AX,thrifts-and-mortgage-finance,financials
+825,OceanFirst Financial Corp.,OCFC,thrifts-and-mortgage-finance,financials
+826,Territorial Bancorp Inc.,TBNK,thrifts-and-mortgage-finance,financials
+827,BankFinancial Corporation,BFIN,thrifts-and-mortgage-finance,financials
+828,MGIC Investment Corporation,MTG,thrifts-and-mortgage-finance,financials
+829,LendingTree Inc,TREE,thrifts-and-mortgage-finance,financials
+830,NMI Holdings Inc,NMIH,thrifts-and-mortgage-finance,financials
+831,"PennyMac Financial Services, Inc.",PFSI,thrifts-and-mortgage-finance,financials
+832,Essent Group Ltd.,ESNT,thrifts-and-mortgage-finance,financials
+833,Biogen Idec Inc.,BIIB,biotechnology,health-care
+834,"MiMedx Group, Inc.",MDXG,biotechnology,health-care
+835,Array BioPharma Inc.,ARRY,biotechnology,health-care
+836,Exact Sciences Corporation,EXAS,biotechnology,health-care
+837,uniQure N.V.,QURE,biotechnology,health-care
+838,Ultragenyx Pharmaceutical Inc.,RARE,biotechnology,health-care
+839,United Therapeutics Corporation,UTHR,biotechnology,health-care
+840,Momenta Pharmaceuticals Inc.,MNTA,biotechnology,health-care
+841,CRISPR Therapeutics AG,CRSP,biotechnology,health-care
+842,Gilead Sciences Inc.,GILD,biotechnology,health-care
+843,Amgen Inc.,AMGN,biotechnology,health-care
+844,Vanda Pharmaceuticals Inc.,VNDA,biotechnology,health-care
+845,"Innoviva, Inc",INVA,biotechnology,health-care
+846,"Immunomedics, Inc.",IMMU,biotechnology,health-care
+847,Celgene Corporation,CELG,biotechnology,health-care
+848,"Alexion Pharmaceuticals, Inc.",ALXN,biotechnology,health-care
+849,"Alkermes, Inc.",ALKS,biotechnology,health-care
+850,Agenus Inc.,AGEN,biotechnology,health-care
+851,"Lexicon Pharmaceuticals, Inc.",LXRX,biotechnology,health-care
+852,"OncoMed Pharmaceuticals, Inc.",OMED,biotechnology,health-care
+853,Shire plc,SHPG,biotechnology,health-care
+854,"Moderna, Inc.",MRNA,biotechnology,health-care
+855,Insmed Incorporated,INSM,biotechnology,health-care
+856,Mesoblast Ltd.,MESO,biotechnology,health-care
+857,Blueprint Medicines Corp.,BPMC,biotechnology,health-care
+858,Vertex Pharmaceuticals Incorporated,VRTX,biotechnology,health-care
+859,"Opko Health, Inc.",OPK,biotechnology,health-care
+860,Seattle Genetics Inc.,SGEN,biotechnology,health-care
+861,"Tesaro, Inc.",TSRO,biotechnology,health-care
+862,"PTC Therapeutics, Inc.",PTCT,biotechnology,health-care
+863,Ligand Pharmaceuticals Incorporated,LGND,biotechnology,health-care
+864,Genomic Health Inc.,GHDX,biotechnology,health-care
+865,Karyopharm Therapeutics Inc.,KPTI,biotechnology,health-care
+866,"Eagle Pharmaceuticals, Inc.",EGRX,biotechnology,health-care
+867,"IVERIC bio, Inc.",ISEE,biotechnology,health-care
+868,"Halozyme Therapeutics, Inc.",HALO,biotechnology,health-care
+869,"INSYS Therapeutics, Inc.",INSY,biotechnology,health-care
+870,"Acorda Therapeutics, Inc.",ACOR,biotechnology,health-care
+871,"Five Prime Therapeutics, Inc.",FPRX,biotechnology,health-care
+872,Immune Design Corp.,IMDZ,biotechnology,health-care
+873,"Ionis Pharmaceuticals, Inc.",IONS,biotechnology,health-care
+874,"bluebird bio, Inc.",BLUE,biotechnology,health-care
+875,"ACADIA Pharmaceuticals, Inc.",ACAD,biotechnology,health-care
+876,MannKind Corp.,MNKD,biotechnology,health-care
+877,Sangamo Therapeutics Inc.,SGMO,biotechnology,health-care
+878,"T2 Biosystems, Inc.",TTOO,biotechnology,health-care
+879,"Spectrum Pharmaceuticals, Inc.",SPPI,biotechnology,health-care
+880,"Cytokinetics, Incorporated",CYTK,biotechnology,health-care
+881,Prothena Corporation plc,PRTA,biotechnology,health-care
+882,"MacroGenics, Inc.",MGNX,biotechnology,health-care
+883,"Regeneron Pharmaceuticals, Inc.",REGN,biotechnology,health-care
+884,"Agios Pharmaceuticals, Inc.",AGIO,biotechnology,health-care
+885,Amarin Corporation PLC,AMRN,biotechnology,health-care
+886,Incyte Corporation,INCY,biotechnology,health-care
+887,"Alnylam Pharmaceuticals, Inc.",ALNY,biotechnology,health-care
+888,"Clovis Oncology, Inc.",CLVS,biotechnology,health-care
+889,Keryx Biopharmaceuticals Inc.,KERX,biotechnology,health-care
+890,"Amicus Therapeutics, Inc.",FOLD,biotechnology,health-care
+891,"BioCryst Pharmaceuticals, Inc.",BCRX,biotechnology,health-care
+892,Repligen Corporation,RGEN,biotechnology,health-care
+893,"Merrimack Pharmaceuticals, Inc.",MACK,biotechnology,health-care
+894,Adaptimmune Therapeutics plc,ADAP,biotechnology,health-care
+895,"Chimerix, Inc.",CMRX,biotechnology,health-care
+896,"Sage Therapeutics, Inc.",SAGE,biotechnology,health-care
+897,"Radius Health, Inc.",RDUS,biotechnology,health-care
+898,Ardelyx Inc.,ARDX,biotechnology,health-care
+899,"Exelixis, Inc.",EXEL,biotechnology,health-care
+900,"Sarepta Therapeutics, Inc.",SRPT,biotechnology,health-care
+901,BioMarin Pharmaceutical Inc.,BMRN,biotechnology,health-care
+902,Invitae Corporation,NVTA,biotechnology,health-care
+903,"Spark Therapeutics, Inc.",ONCE,biotechnology,health-care
+904,"Emergent BioSolutions, Inc.",EBS,biotechnology,health-care
+905,Dynavax Technologies Corporation,DVAX,biotechnology,health-care
+906,"Rigel Pharmaceuticals, Inc.",RIGL,biotechnology,health-care
+907,Geron Corporation,GERN,biotechnology,health-care
+908,"Puma Biotechnology, Inc.",PBYI,biotechnology,health-care
+909,Ironwood Pharmaceuticals Inc.,IRWD,biotechnology,health-care
+910,"Xencor, Inc.",XNCR,biotechnology,health-care
+911,ZIOPHARM Oncology Inc,ZIOP,biotechnology,health-care
+912,"Adamas Pharmaceuticals, Inc.",ADMS,biotechnology,health-care
+913,Regulus Therapeutics Inc.,RGLS,biotechnology,health-care
+914,Acceleron Pharma Inc.,XLRN,biotechnology,health-care
+915,Retrophin Inc.,RTRX,biotechnology,health-care
+916,"FibroGen, Inc",FGEN,biotechnology,health-care
+917,"Stemline Therapeutics, Inc.",STML,biotechnology,health-care
+918,"Global Blood Therapeutics, Inc.",GBT,biotechnology,health-care
+919,"Fate Therapeutics, Inc.",FATE,biotechnology,health-care
+920,"BeiGene, Ltd.",BGNE,biotechnology,health-care
+921,"Denali Therapeutics, Inc.",DNLI,biotechnology,health-care
+922,"Celldex Therapeutics, Inc.",CLDX,biotechnology,health-care
+923,vTv Therapeutics Inc.,VTVT,biotechnology,health-care
+924,Immunogen Inc.,IMGN,biotechnology,health-care
+925,"Epizyme, Inc.",EPZM,biotechnology,health-care
+926,"GlycoMimetics, Inc.",GLYC,biotechnology,health-care
+927, Chinook Therapeutics,KDNY,biotechnology,health-care
+928,"Novavax, Inc.",NVAX,biotechnology,health-care
+929,"Intercept Pharmaceuticals, Inc.",ICPT,biotechnology,health-care
+930,"Precigen, Inc.",PGEN,biotechnology,health-care
+931,"Portola Pharmaceuticals, Inc.",PTLA,biotechnology,health-care
+932,Myriad Genetics Inc.,MYGN,biotechnology,health-care
+933,"Cara Therapeutics, Inc.",CARA,biotechnology,health-care
+934,Neurocrine Biosciences Inc.,NBIX,biotechnology,health-care
+935,"Inovio Pharmaceuticals, Inc.",INO,biotechnology,health-care
+936,"Arena Pharmaceuticals, Inc.",ARNA,biotechnology,health-care
+937,La Jolla Pharmaceutical Company,LJPC,biotechnology,health-care
+938,"Infinity Pharmaceuticals, Inc.",INFI,biotechnology,health-care
+939,"Verastem, Inc.",VSTM,biotechnology,health-care
+940,"TG Therapeutics, Inc.",TGTX,biotechnology,health-care
+941,Abeona Therapeutics Inc.,ABEO,biotechnology,health-care
+942,"Corbus Pharmaceuticals Holdings, Inc.",CRBP,biotechnology,health-care
+943,"Lumos Pharma, Inc. ",LUMO,biotechnology,health-care
+944,Kamada Ltd.,KMDA,biotechnology,health-care
+945,"PDL BioPharma, Inc.",PDLI,biotechnology,health-care
+946,Ascendis Pharma A/S,ASND,biotechnology,health-care
+947,Myovant Sciences Ltd.,MYOV,biotechnology,health-care
+948,"Frequency Therapeutics, Inc.",FREQ,biotechnology,health-care
+949,Applied Genetic Technologies Corporation,AGTC,biotechnology,health-care
+950,"Arrowhead Pharmaceuticals, Inc.",ARWR,biotechnology,health-care
+951,"Enanta Pharmaceuticals, Inc.",ENTA,biotechnology,health-care
+952,"Trevena, Inc.",TRVN,biotechnology,health-care
+953,"Organovo Holdings, Inc.",ONVO,biotechnology,health-care
+954,"AMAG Pharmaceuticals, Inc.",AMAG,biotechnology,health-care
+955,"Intuitive Surgical, Inc.",ISRG,health-care-equipment-and-supplies,health-care
+956,Abbott Laboratories,ABT,health-care-equipment-and-supplies,health-care
+957,Align Technology Inc.,ALGN,health-care-equipment-and-supplies,health-care
+958,Edwards Lifesciences Corp.,EW,health-care-equipment-and-supplies,health-care
+959,"West Pharmaceutical Services, Inc.",WST,health-care-equipment-and-supplies,health-care
+960,"DexCom, Inc.",DXCM,health-care-equipment-and-supplies,health-care
+961,Varian Medical Systems Inc.,VAR,health-care-equipment-and-supplies,health-care
+962,Masimo Corporation,MASI,health-care-equipment-and-supplies,health-care
+963,Boston Scientific Corporation,BSX,health-care-equipment-and-supplies,health-care
+964,Integra LifeSciences Holdings Corporation,IART,health-care-equipment-and-supplies,health-care
+965,"Globus Medical, Inc.",GMED,health-care-equipment-and-supplies,health-care
+966,"Merit Medical Systems, Inc.",MMSI,health-care-equipment-and-supplies,health-care
+967,CONMED Corporation,CNMD,health-care-equipment-and-supplies,health-care
+968,"GenMark Diagnostics, Inc.",GNMK,health-care-equipment-and-supplies,health-care
+969,"Penumbra, Inc.",PEN,health-care-equipment-and-supplies,health-care
+970,NovoCure Ltd,NVCR,health-care-equipment-and-supplies,health-care
+971,Baxter International Inc.,BAX,health-care-equipment-and-supplies,health-care
+972,Abiomed Inc.,ABMD,health-care-equipment-and-supplies,health-care
+973,"IDEXX Laboratories, Inc.",IDXX,health-care-equipment-and-supplies,health-care
+974,Teleflex Incorporated,TFX,health-care-equipment-and-supplies,health-care
+975,Integer Holdings Corp,ITGR,health-care-equipment-and-supplies,health-care
+976,Stryker Corp.,SYK,health-care-equipment-and-supplies,health-care
+977,ResMed Inc.,RMD,health-care-equipment-and-supplies,health-care
+978,"NuVasive, Inc.",NUVA,health-care-equipment-and-supplies,health-care
+979,Quidel Corp.,QDEL,health-care-equipment-and-supplies,health-care
+980,Accuray Incorporated,ARAY,health-care-equipment-and-supplies,health-care
+981,Natus Medical Inc.,NTUS,health-care-equipment-and-supplies,health-care
+982,"LeMaitre Vascular, Inc.",LMAT,health-care-equipment-and-supplies,health-care
+983,Cerus Corporation,CERS,health-care-equipment-and-supplies,health-care
+984,Invacare Corporation,IVC,health-care-equipment-and-supplies,health-care
+985,Envista Holdings Corp.,NVST,health-care-equipment-and-supplies,health-care
+986,Quotient Ltd,QTNT,health-care-equipment-and-supplies,health-care
+987,Steris Corp.,STE,health-care-equipment-and-supplies,health-care
+988,"Veracyte, Inc.",VCYT,health-care-equipment-and-supplies,health-care
+989,"K2M Group Holdings, Inc.",KTWO,health-care-equipment-and-supplies,health-care
+990,Mazor Robotics Ltd.,MZOR,health-care-equipment-and-supplies,health-care
+991,"Avanos Medical, Inc.",AVNS,health-care-equipment-and-supplies,health-care
+992,Oxford Immunotec Global PLC,OXFD,health-care-equipment-and-supplies,health-care
+993,Haemonetics Corp.,HAE,health-care-equipment-and-supplies,health-care
+994,Cardiovascular Systems Inc.,CSII,health-care-equipment-and-supplies,health-care
+995,Hologic Inc.,HOLX,health-care-equipment-and-supplies,health-care
+996,Insulet Corporation,PODD,health-care-equipment-and-supplies,health-care
+997,"ConforMIS, Inc.",CFMS,health-care-equipment-and-supplies,health-care
+998,OraSure Technologies Inc.,OSUR,health-care-equipment-and-supplies,health-care
+999,Endologix Inc.,ELGX,health-care-equipment-and-supplies,health-care
+1000,"CryoLife, Inc.",CRY,health-care-equipment-and-supplies,health-care
+1001,"Anika Therapeutics, Inc.",ANIK,health-care-equipment-and-supplies,health-care
+1002,"Inogen, Inc",INGN,health-care-equipment-and-supplies,health-care
+1003,Cytosorbents Corporation,CTSO,health-care-equipment-and-supplies,health-care
+1004,"Surmodics, Inc.",SRDX,health-care-equipment-and-supplies,health-care
+1005,"Cutera, Inc.",CUTR,health-care-equipment-and-supplies,health-care
+1006,"Becton, Dickinson and Company",BDX,health-care-equipment-and-supplies,health-care
+1007,DENTSPLY Sirona Inc.,XRAY,health-care-equipment-and-supplies,health-care
+1008,"Nxstage Medical, Inc.",NXTM,health-care-equipment-and-supplies,health-care
+1009,"ICU Medical, Inc.",ICUI,health-care-equipment-and-supplies,health-care
+1010,"Tandem Diabetes Care, Inc.",TNDM,health-care-equipment-and-supplies,health-care
+1011,Nevro Corp.,NVRO,health-care-equipment-and-supplies,health-care
+1012,"AtriCure, Inc.",ATRC,health-care-equipment-and-supplies,health-care
+1013,Glaukos Corporation,GKOS,health-care-equipment-and-supplies,health-care
+1014,"iRhythm Technologies, Inc.",IRTC,health-care-equipment-and-supplies,health-care
+1015,"Hill-Rom Holdings, Inc.",HRC,health-care-equipment-and-supplies,health-care
+1016,"Zimmer Biomet Holdings, Inc.",ZBH,health-care-equipment-and-supplies,health-care
+1017,"Surgalign Holdings, Inc.",SRGA,health-care-equipment-and-supplies,health-care
+1018,"Rockwell Medical, Inc.",RMTI,health-care-equipment-and-supplies,health-care
+1019,Alcon Inc.,ALC,health-care-equipment-and-supplies,health-care
+1020,Meridian Bioscience Inc.,VIVO,health-care-equipment-and-supplies,health-care
+1021,"SmileDirectClub, Inc.",SDC,health-care-equipment-and-supplies,health-care
+1022,Wright Medical Group Inc.,WMGI,health-care-equipment-and-supplies,health-care
+1023,"Medtronic, Inc.",MDT,health-care-equipment-and-supplies,health-care
+1024,The Cooper Companies Inc.,COO,health-care-equipment-and-supplies,health-care
+1025,Cantel Medical Corp.,CMD,health-care-equipment-and-supplies,health-care
+1026,Neogen Corp.,NEOG,health-care-equipment-and-supplies,health-care
+1027,Aceto Corporation,ACET,health-care-providers-and-services,health-care
+1028,"Unitedhealth Group, Inc.",UNH,health-care-providers-and-services,health-care
+1029,Tenet Healthcare Corp.,THC,health-care-providers-and-services,health-care
+1030,Quest Diagnostics Inc.,DGX,health-care-providers-and-services,health-care
+1031,"HCA Healthcare, Inc.",HCA,health-care-providers-and-services,health-care
+1032,Centene Corp.,CNC,health-care-providers-and-services,health-care
+1033,Aetna Inc.,AET,health-care-providers-and-services,health-care
+1034,Laboratory Corp. of America Holdings,LH,health-care-providers-and-services,health-care
+1035,"Community Health Systems, Inc.",CYH,health-care-providers-and-services,health-care
+1036,"WellCare Health Plans, Inc.",WCG,health-care-providers-and-services,health-care
+1037,Anthem Inc,ANTM,health-care-providers-and-services,health-care
+1038,Express Scripts Inc.,ESRX,health-care-providers-and-services,health-care
+1039,"Teladoc, Inc.",TDOC,health-care-providers-and-services,health-care
+1040,Amedisys Inc.,AMED,health-care-providers-and-services,health-care
+1041,Molina Healthcare Inc.,MOH,health-care-providers-and-services,health-care
+1042,Encompass Health Corp.,EHC,health-care-providers-and-services,health-care
+1043,"The Ensign Group, Inc.",ENSG,health-care-providers-and-services,health-care
+1044,Fresenius Medical Care Corporation,FMS,health-care-providers-and-services,health-care
+1045,"DaVita, Inc.",DVA,health-care-providers-and-services,health-care
+1046,Biotelemetry Inc,BEAT,health-care-providers-and-services,health-care
+1047,"Acadia Healthcare Company, Inc.",ACHC,health-care-providers-and-services,health-care
+1048,Universal Health Services Inc.,UHS,health-care-providers-and-services,health-care
+1049,Chemed Corp.,CHE,health-care-providers-and-services,health-care
+1050,Select Medical Holdings Corporation,SEM,health-care-providers-and-services,health-care
+1051,Lifepoint Hospitals Inc.,LPNT,health-care-providers-and-services,health-care
+1052,Henry Schein Inc.,HSIC,health-care-providers-and-services,health-care
+1053,"Premier, Inc.",PINC,health-care-providers-and-services,health-care
+1054,Owens & Minor Inc.,OMI,health-care-providers-and-services,health-care
+1055,Addus HomeCare Corporation,ADUS,health-care-providers-and-services,health-care
+1056,Humana Inc.,HUM,health-care-providers-and-services,health-care
+1057,McKesson Corporation,MCK,health-care-providers-and-services,health-care
+1058,"Option Care Health, Inc.",OPCH,health-care-providers-and-services,health-care
+1059,"AAC Holdings, Inc.",AACH,health-care-providers-and-services,health-care
+1060,"Surgery Partners, Inc.",SGRY,health-care-providers-and-services,health-care
+1061,"LHC Group, Inc.",LHCG,health-care-providers-and-services,health-care
+1062,Brookdale Senior Living Inc.,BKD,health-care-providers-and-services,health-care
+1063,"Cross Country Healthcare, Inc.",CCRN,health-care-providers-and-services,health-care
+1064,CIGNA Corporation,CI,health-care-providers-and-services,health-care
+1065,"Cardinal Health, Inc.",CAH,health-care-providers-and-services,health-care
+1066,AmerisourceBergen Corporation,ABC,health-care-providers-and-services,health-care
+1067,"U.S. Physical Therapy, Inc.",USPH,health-care-providers-and-services,health-care
+1068,Capital Senior Living Corp.,CSU,health-care-providers-and-services,health-care
+1069,AMN Healthcare Services Inc.,AMN,health-care-providers-and-services,health-care
+1070,"Tivity Health, Inc.",TVTY,health-care-providers-and-services,health-care
+1071,"PetIQ, Inc.",PETQ,health-care-providers-and-services,health-care
+1072,Aceto Corporation,ACET,health-care-providers-and-services,health-care
+1073,"Progyny, Inc.",PGNY,health-care-providers-and-services,health-care
+1074,"MEDNAX, Inc.",MD,health-care-providers-and-services,health-care
+1075,Triple-S Management Corporation,GTS,health-care-providers-and-services,health-care
+1076,"American Renal Associates Holdings, Inc",ARA,health-care-providers-and-services,health-care
+1077,"Genesis Healthcare, Inc.",GEN,health-care-providers-and-services,health-care
+1078,Diplomat Pharmacy Inc,DPLO,health-care-providers-and-services,health-care
+1079,"Covetrus, Inc.",CVET,health-care-providers-and-services,health-care
+1080,Patterson Companies Inc.,PDCO,health-care-providers-and-services,health-care
+1081,"HealthEquity, Inc.",HQY,health-care-providers-and-services,health-care
+1082,"Civitas Solutions, Inc.",CIVI,health-care-providers-and-services,health-care
+1083,Changyou.com Limited,CYOU,health-care-technology,health-care
+1084,"NextGen Healthcare, Inc.",NXGN,health-care-technology,health-care
+1085,Healthstream Inc,HSTM,health-care-technology,health-care
+1086,"Medidata Solutions, Inc.",MDSO,health-care-technology,health-care
+1087,Omnicell Inc.,OMCL,health-care-technology,health-care
+1088,Cerner Corporation,CERN,health-care-technology,health-care
+1089,"Inovalon Holdings, Inc.",INOV,health-care-technology,health-care
+1090,"Livongo Health, Inc.",LVGO,health-care-technology,health-care
+1091,"Allscripts Healthcare Solutions, Inc.",MDRX,health-care-technology,health-care
+1092,"Vocera Communications, Inc.",VCRA,health-care-technology,health-care
+1093,"Inspire Medical Systems, Inc.",INSP,health-care-technology,health-care
+1094,Change Healthcare Inc.,CHNG,health-care-technology,health-care
+1095,Computer Programs & Systems Inc.,CPSI,health-care-technology,health-care
+1096,"Evolent Health, Inc.",EVH,health-care-technology,health-care
+1097,Open Text Corp.,OTEX,health-care-technology,health-care
+1098,HMS Holdings Corp.,HMSY,health-care-technology,health-care
+1099,"Schrödinger, Inc.",SDGR,health-care-technology,health-care
+1100,"athenahealth, Inc.",ATHN,health-care-technology,health-care
+1101,Veeva Systems Inc.,VEEV,health-care-technology,health-care
+1102, IQVIA Holdings Inc.,IQV,life-sciences-tools-and-services,health-care
+1103,"Thermo Fisher Scientific, Inc.",TMO,life-sciences-tools-and-services,health-care
+1104,ICON plc,ICLR,life-sciences-tools-and-services,health-care
+1105,"Medpace Holdings, Inc.",MEDP,life-sciences-tools-and-services,health-care
+1106,Waters Corp.,WAT,life-sciences-tools-and-services,health-care
+1107,"NeoGenomics, Inc.",NEO,life-sciences-tools-and-services,health-care
+1108,Qiagen NV,QGEN,life-sciences-tools-and-services,health-care
+1109,"PPD, Inc.",PPD,life-sciences-tools-and-services,health-care
+1110,"Avantor, Inc.",AVTR,life-sciences-tools-and-services,health-care
+1111,PerkinElmer Inc.,PKI,life-sciences-tools-and-services,health-care
+1112,"Charles River Laboratories International, Inc.",CRL,life-sciences-tools-and-services,health-care
+1113,"Syneos Health, Inc.",SYNH,life-sciences-tools-and-services,health-care
+1114,Illumina Inc.,ILMN,life-sciences-tools-and-services,health-care
+1115,"Bio-Rad Laboratories, Inc.",BIO,life-sciences-tools-and-services,health-care
+1116,Bruker Corporation,BRKR,life-sciences-tools-and-services,health-care
+1117,"Pacific Biosciences of California, Inc.",PACB,life-sciences-tools-and-services,health-care
+1118,PRA Health Sciences Inc,PRAH,life-sciences-tools-and-services,health-care
+1119,Techne Corp.,TECH,life-sciences-tools-and-services,health-care
+1120,Compugen Ltd.,CGEN,life-sciences-tools-and-services,health-care
+1121,Cambrex Corporation,CBM,life-sciences-tools-and-services,health-care
+1122,"Mettler-Toledo International, Inc.",MTD,life-sciences-tools-and-services,health-care
+1123,Luminex Corporation,LMNX,life-sciences-tools-and-services,health-care
+1124,Fluidigm Corporation,FLDM,life-sciences-tools-and-services,health-care
+1125,"Accelerate Diagnostics, Inc.",AXDX,life-sciences-tools-and-services,health-care
+1126,"NanoString Technologies, Inc.",NSTG,life-sciences-tools-and-services,health-care
+1127,Agilent Technologies Inc.,A,life-sciences-tools-and-services,health-care
+1128,Johnson & Johnson,JNJ,pharmaceuticals,health-care
+1129,Pfizer Inc.,PFE,pharmaceuticals,health-care
+1130,Merck & Co. Inc.,MRK,pharmaceuticals,health-care
+1131,Eli Lilly & Co.,LLY,pharmaceuticals,health-care
+1132,Novartis AG,NVS,pharmaceuticals,health-care
+1133,Allergan PLC,AGN,pharmaceuticals,health-care
+1134,The Medicines Co.,MDCO,pharmaceuticals,health-care
+1135,Taro Pharmaceutical Industries Ltd,TARO,pharmaceuticals,health-care
+1136,Pacira Pharmaceuticals Inc.,PCRX,pharmaceuticals,health-care
+1137,"Aratana Therapeutics, Inc.",PETX,pharmaceuticals,health-care
+1138,"Evolus, Inc.",EOLS,pharmaceuticals,health-care
+1139,HEXO Corp.,HEXO,pharmaceuticals,health-care
+1140,AbbVie Inc.,ABBV,pharmaceuticals,health-care
+1141,"Horizon Pharma, Inc.",HZNP,pharmaceuticals,health-care
+1142,"Intersect ENT, Inc.",XENT,pharmaceuticals,health-care
+1143,"Jazz Pharmaceuticals, Inc.",JAZZ,pharmaceuticals,health-care
+1144,Bausch Health Companies Inc.,BHC,pharmaceuticals,health-care
+1145,"Catalent, Inc.",CTLT,pharmaceuticals,health-care
+1146,"Endocyte, Inc.",ECYT,pharmaceuticals,health-care
+1147,GW Pharmaceuticals PLC - ADR,GWPH,pharmaceuticals,health-care
+1148,"Supernus Pharmaceuticals, Inc.",SUPN,pharmaceuticals,health-care
+1149,Corcept Therapeutics Incorporated,CORT,pharmaceuticals,health-care
+1150,Perrigo Co.,PRGO,pharmaceuticals,health-care
+1151,"Lannett Company, Inc.",LCI,pharmaceuticals,health-care
+1152,"Tetraphase Pharmaceuticals, Inc.",TTPH,pharmaceuticals,health-care
+1153,Teva Pharmaceutical Industries Limited,TEVA,pharmaceuticals,health-care
+1154,Bristol-Myers Squibb Company,BMY,pharmaceuticals,health-care
+1155,Zoetis Inc.,ZTS,pharmaceuticals,health-care
+1156,AstraZeneca PLC,AZN,pharmaceuticals,health-care
+1157,"BioDelivery Sciences International, Inc.",BDSI,pharmaceuticals,health-care
+1158,Heska Corporation,HSKA,pharmaceuticals,health-care
+1159,"Achaogen, Inc.",AKAO,pharmaceuticals,health-care
+1160,"ANI Pharmaceuticals, Inc.",ANIP,pharmaceuticals,health-care
+1161,"Arvinas, Inc.",ARVN,pharmaceuticals,health-care
+1162,Nektar Therapeutics,NKTR,pharmaceuticals,health-care
+1163,Endo Pharmaceuticals Holdings Inc.,ENDP,pharmaceuticals,health-care
+1164,"AcelRx Pharmaceuticals, Inc.",ACRX,pharmaceuticals,health-care
+1165,"Collegium Pharmaceutical, Inc.",COLL,pharmaceuticals,health-care
+1166,"Theravance Biopharma, Inc.",TBPH,pharmaceuticals,health-care
+1167,"Mylan, Inc.",MYL,pharmaceuticals,health-care
+1168,"Assertio Therapeutics, Inc.",ASRT,pharmaceuticals,health-care
+1169,"Amneal Pharmaceuticals, Inc.",AMRX,pharmaceuticals,health-care
+1170,"Amphastar Pharmaceuticals, Inc.",AMPH,pharmaceuticals,health-care
+1171,"Elanco Animal Health, Inc.",ELAN,pharmaceuticals,health-care
+1172,"TherapeuticsMD, Inc.",TXMD,pharmaceuticals,health-care
+1173,Intra-Cellular Therapies Inc.,ITCI,pharmaceuticals,health-care
+1174,Avadel Pharmaceuticals Plc,AVDL,pharmaceuticals,health-care
+1175,Canopy Growth Corp.,CGC,pharmaceuticals,health-care
+1176,"Zynerba Pharmaceuticals, Inc.",ZYNE,pharmaceuticals,health-care
+1177,Omeros Corp,OMER,pharmaceuticals,health-care
+1178,"Tilray, Inc.",TLRY,pharmaceuticals,health-care
+1179,"Revance Therapeutics, Inc.",RVNC,pharmaceuticals,health-care
+1180,"Zogenix, Inc.",ZGNX,pharmaceuticals,health-care
+1181,Mallinckrodt PLC,MNK,pharmaceuticals,health-care
+1182,"Melinta Therapeutics, Inc.",MLNT,pharmaceuticals,health-care
+1183,MediWound Ltd.,MDWD,pharmaceuticals,health-care
+1184,"Salarius Pharmaceuticals, Inc.",SLRX,pharmaceuticals,health-care
+1185,"Aurora Cannabis, Inc.",ACB,pharmaceuticals,health-care
+1186,Foamix Pharmaceuticals Ltd.,FOMX,pharmaceuticals,health-care
+1187,"Organigram Holdings, Inc.",OGI,pharmaceuticals,health-care
+1188,"Teligent, Inc.",TLGT,pharmaceuticals,health-care
+1189,HEXO Corp.,HEXO,pharmaceuticals,health-care
+1190,L-3 Communications Holdings Inc.,LLL,aerospace-and-defense,industrials
+1191,Hexcel Corp.,HXL,aerospace-and-defense,industrials
+1192,Lockheed Martin Corporation,LMT,aerospace-and-defense,industrials
+1193,Teledyne Technologies Inc.,TDY,aerospace-and-defense,industrials
+1194,Northrop Grumman Corporation,NOC,aerospace-and-defense,industrials
+1195,Raytheon Co.,RTN,aerospace-and-defense,industrials
+1196,"Aerojet Rocketdyne Holdings, Inc.",AJRD,aerospace-and-defense,industrials
+1197,Raytheon Technologies Corp.,RTX,aerospace-and-defense,industrials
+1198,Boeing Co.,BA,aerospace-and-defense,industrials
+1199,General Dynamics Corp.,GD,aerospace-and-defense,industrials
+1200,Embraer SA,ERJ,aerospace-and-defense,industrials
+1201,"Engility Holdings, Inc.",EGL,aerospace-and-defense,industrials
+1202,Curtiss-Wright Corp.,CW,aerospace-and-defense,industrials
+1203,Ducommun Incorporated,DCO,aerospace-and-defense,industrials
+1204,Textron Inc.,TXT,aerospace-and-defense,industrials
+1205,"Kratos Defense & Security Solutions, Inc.",KTOS,aerospace-and-defense,industrials
+1206,Honeywell International Inc.,HON,aerospace-and-defense,industrials
+1207,Astronics Corporation,ATRO,aerospace-and-defense,industrials
+1208,"BWX Technologies, Inc.",BWXT,aerospace-and-defense,industrials
+1209,Spirit AeroSystems Holdings Inc,SPR,aerospace-and-defense,industrials
+1210,The KEYW Holding Corporation,KEYW,aerospace-and-defense,industrials
+1211,Parsons Corp.,PSN,aerospace-and-defense,industrials
+1212,"Huntington Ingalls Industries, Inc.",HII,aerospace-and-defense,industrials
+1213,"Triumph Group, Inc.",TGI,aerospace-and-defense,industrials
+1214,"Axon Enterprise, Inc.",AAXN,aerospace-and-defense,industrials
+1215,Sparton Corporation,SPA,aerospace-and-defense,industrials
+1216,Moog Inc.,MOG-A,aerospace-and-defense,industrials
+1217,Howmet Aerospace Inc.,HWM,aerospace-and-defense,industrials
+1218,"Vectrus, Inc.",VEC,aerospace-and-defense,industrials
+1219,TransDigm Group Incorporated,TDG,aerospace-and-defense,industrials
+1220,Cubic Corporation,CUB,aerospace-and-defense,industrials
+1221,Rockwell Collins Inc.,COL,aerospace-and-defense,industrials
+1222,Elbit Systems Ltd.,ESLT,aerospace-and-defense,industrials
+1223,"AeroVironment, Inc.",AVAV,aerospace-and-defense,industrials
+1224,AAR Corp.,AIR,aerospace-and-defense,industrials
+1225,HEICO Corp.,HEI,aerospace-and-defense,industrials
+1226,CH Robinson Worldwide Inc.,CHRW,air-freight-and-logistics,industrials
+1227,"United Parcel Service, Inc.",UPS,air-freight-and-logistics,industrials
+1228,"Echo Global Logistics, Inc.",ECHO,air-freight-and-logistics,industrials
+1229,"Air Transport Services Group, Inc.",ATSG,air-freight-and-logistics,industrials
+1230,Forward Air Corp.,FWRD,air-freight-and-logistics,industrials
+1231,Hub Group Inc.,HUBG,air-freight-and-logistics,industrials
+1232,Expeditors International of Washington Inc.,EXPD,air-freight-and-logistics,industrials
+1233,Park-Ohio Holdings Corp.,PKOH,air-freight-and-logistics,industrials
+1234,Atlas Air Worldwide Holdings Inc.,AAWW,air-freight-and-logistics,industrials
+1235,"XPO Logistics, Inc.",XPO,air-freight-and-logistics,industrials
+1236,"BEST, Inc. ADS",BEST,air-freight-and-logistics,industrials
+1237,FedEx Corporation,FDX,air-freight-and-logistics,industrials
+1238,Delta Air Lines Inc.,DAL,airlines,industrials
+1239,"United Continental Holdings, Inc.",UAL,airlines,industrials
+1240,Southwest Airlines Co.,LUV,airlines,industrials
+1241,American Airlines Group Inc.,AAL,airlines,industrials
+1242,"Alaska Air Group, Inc.",ALK,airlines,industrials
+1243,JetBlue Airways Corporation,JBLU,airlines,industrials
+1244,Hawaiian Holdings Inc,HA,airlines,industrials
+1245,Spirit Airlines Inc,SAVE,airlines,industrials
+1246,Allegiant Travel Company,ALGT,airlines,industrials
+1247,SkyWest Inc.,SKYW,airlines,industrials
+1248,Copa Holdings SA,CPA,airlines,industrials
+1249,"Lennox International, Inc.",LII,building-products-1,industrials
+1250,Universal Forest Products Inc.,UFPI,building-products-1,industrials
+1251,USG Corporation,USG,building-products-1,industrials
+1252,Allegion plc,ALLE,building-products-1,industrials
+1253,"Simpson Manufacturing Co., Inc.",SSD,building-products-1,industrials
+1254,"Armstrong World Industries, Inc.",AWI,building-products-1,industrials
+1255,Masco Corporation,MAS,building-products-1,industrials
+1256,Owens Corning,OC,building-products-1,industrials
+1257,"Fortune Brands Home & Security, Inc.",FBHS,building-products-1,industrials
+1258,AO Smith Corp.,AOS,building-products-1,industrials
+1259,"Gibraltar Industries, Inc.",ROCK,building-products-1,industrials
+1260,"Patrick Industries, Inc.",PATK,building-products-1,industrials
+1261,"Builders FirstSource, Inc.",BLDR,building-products-1,industrials
+1262,Trex Co. Inc.,TREX,building-products-1,industrials
+1263,Masonite International Corporation,DOOR,building-products-1,industrials
+1264,"JELD-WEN Holding, Inc.",JELD,building-products-1,industrials
+1265,"PGT Innovations, Inc.",PGTI,building-products-1,industrials
+1266,AAON Inc.,AAON,building-products-1,industrials
+1267,"Advanced Drainage Systems, Inc.",WMS,building-products-1,industrials
+1268,"Cornerstone Building Brands, Inc.",CNR,building-products-1,industrials
+1269,"Continental Building Products, Inc.",CBPX,building-products-1,industrials
+1270,Griffon Corporation,GFF,building-products-1,industrials
+1271,American Woodmark Corp,AMWD,building-products-1,industrials
+1272,Quanex Building Products Corporation,NX,building-products-1,industrials
+1273,"Apogee Enterprises, Inc.",APOG,building-products-1,industrials
+1274,"Heritage-Crystal Clean, Inc.",HCCI,commercial-services-and-supplies,industrials
+1275,HNI Corp.,HNI,commercial-services-and-supplies,industrials
+1276,Healthcare Services Group Inc.,HCSG,commercial-services-and-supplies,industrials
+1277,UniFirst Corp.,UNF,commercial-services-and-supplies,industrials
+1278,"Mobile Mini, Inc.",MINI,commercial-services-and-supplies,industrials
+1279,Knoll Inc.,KNL,commercial-services-and-supplies,industrials
+1280,ACCO Brands Corporation,ACCO,commercial-services-and-supplies,industrials
+1281,Rollins Inc.,ROL,commercial-services-and-supplies,industrials
+1282,Waste Connections Inc.,WCN,commercial-services-and-supplies,industrials
+1283,Mine Safety Appliances Co.,MSA,commercial-services-and-supplies,industrials
+1284,Brinks Co.,BCO,commercial-services-and-supplies,industrials
+1285,Covanta Holding Corporation,CVA,commercial-services-and-supplies,industrials
+1286,McGrath Rentcorp,MGRC,commercial-services-and-supplies,industrials
+1287,Viad Corp,VVI,commercial-services-and-supplies,industrials
+1288,"Casella Waste Systems, Inc.",CWST,commercial-services-and-supplies,industrials
+1289,Pitney Bowes Inc.,PBI,commercial-services-and-supplies,industrials
+1290,"Waste Management, Inc.",WM,commercial-services-and-supplies,industrials
+1291,"IAA, Inc.",IAA,commercial-services-and-supplies,industrials
+1292,Johnson Controls Inc.,JCI,commercial-services-and-supplies,industrials
+1293,Thomson Reuters Corporation,TRI,commercial-services-and-supplies,industrials
+1294,Multi-Color Corp.,LABL,commercial-services-and-supplies,industrials
+1295,"KAR Auction Services, Inc.",KAR,commercial-services-and-supplies,industrials
+1296,"Quad Graphics, Inc.",QUAD,commercial-services-and-supplies,industrials
+1297,"Clean Harbors, Inc.",CLH,commercial-services-and-supplies,industrials
+1298,CECO Environmental Corp.,CECE,commercial-services-and-supplies,industrials
+1299,Team Inc.,TISI,commercial-services-and-supplies,industrials
+1300,"Advanced Disposal Services, Inc.",ADSW,commercial-services-and-supplies,industrials
+1301,"Stericycle, Inc.",SRCL,commercial-services-and-supplies,industrials
+1302,"Kelly Services, Inc.",KELYA,commercial-services-and-supplies,industrials
+1303,"Republic Services, Inc.",RSG,commercial-services-and-supplies,industrials
+1304,Ritchie Bros. Auctioneers Incorporated,RBA,commercial-services-and-supplies,industrials
+1305,"Hudson Technologies, Inc.",HDSN,commercial-services-and-supplies,industrials
+1306,Deluxe Corp.,DLX,commercial-services-and-supplies,industrials
+1307,InnerWorkings Inc.,INWK,commercial-services-and-supplies,industrials
+1308,"US Ecology, Inc.",ECOL,commercial-services-and-supplies,industrials
+1309,SP Plus Corporation,SP,commercial-services-and-supplies,industrials
+1310,Interface Inc.,TILE,commercial-services-and-supplies,industrials
+1311,Tetra Tech Inc.,TTEK,commercial-services-and-supplies,industrials
+1312,"Copart, Inc.",CPRT,commercial-services-and-supplies,industrials
+1313,51job Inc.,JOBS,commercial-services-and-supplies,industrials
+1314,ABM Industries Inc.,ABM,commercial-services-and-supplies,industrials
+1315,Herman Miller Inc.,MLHR,commercial-services-and-supplies,industrials
+1316,Cintas Corporation,CTAS,commercial-services-and-supplies,industrials
+1317,Steelcase Inc.,SCS,commercial-services-and-supplies,industrials
+1318,TRI POINTE GROUP INC,TPH,construction-and-engineering,industrials
+1319,Comfort Systems USA Inc.,FIX,construction-and-engineering,industrials
+1320,Aegion Corporation,AEGN,construction-and-engineering,industrials
+1321,"MYR Group, Inc.",MYRG,construction-and-engineering,industrials
+1322,"Orion Group Holdings, Inc.",ORN,construction-and-engineering,industrials
+1323,"Arcosa, Inc.",ACA,construction-and-engineering,industrials
+1324,"Quanta Services, Inc.",PWR,construction-and-engineering,industrials
+1325,"KBR, Inc.",KBR,construction-and-engineering,industrials
+1326,EMCOR Group Inc.,EME,construction-and-engineering,industrials
+1327,"MasTec, Inc.",MTZ,construction-and-engineering,industrials
+1328,Granite Construction Incorporated,GVA,construction-and-engineering,industrials
+1329,"Ameresco, Inc.",AMRC,construction-and-engineering,industrials
+1330,Great Lakes Dredge & Dock Corporation,GLDD,construction-and-engineering,industrials
+1331,Tutor Perini Corporation,TPC,construction-and-engineering,industrials
+1332,Primoris Services Corporation,PRIM,construction-and-engineering,industrials
+1333,"NV5 Global, Inc.",NVEE,construction-and-engineering,industrials
+1334,Fluor Corporation,FLR,construction-and-engineering,industrials
+1335,"Beazer Homes USA, Inc.",BZH,construction-and-engineering,industrials
+1336,AECOM Technology Corporation,ACM,construction-and-engineering,industrials
+1337,Dycom Industries Inc.,DY,construction-and-engineering,industrials
+1338,Jacobs Engineering Group Inc.,J,construction-and-engineering,industrials
+1339,Granite Construction Incorporated,GVA,construction-and-engineering,industrials
+1340,"Argan, Inc.",AGX,construction-and-engineering,industrials
+1341,Fluor Corporation,FLR,construction-and-engineering,industrials
+1342,"Acuity Brands, Inc.",AYI,electrical-equipment,industrials
+1343,AZZ Incorporated,AZZ,electrical-equipment,industrials
+1344,Vicor Corp.,VICR,electrical-equipment,industrials
+1345,Roper Technologies Inc.,ROP,electrical-equipment,industrials
+1346,Sensata Technologies Holding NV,ST,electrical-equipment,industrials
+1347,Franklin Electric Co. Inc.,FELE,electrical-equipment,industrials
+1348,Hubbell Inc.,HUBB,electrical-equipment,industrials
+1349,Encore Wire Corp.,WIRE,electrical-equipment,industrials
+1350,"Enphase Energy, Inc.",ENPH,electrical-equipment,industrials
+1351,Generac Holdings Inc.,GNRC,electrical-equipment,industrials
+1352,Regal Beloit Corporation,RBC,electrical-equipment,industrials
+1353,Ametek Inc.,AME,electrical-equipment,industrials
+1354,Bloom Energy Corp.,BE,electrical-equipment,industrials
+1355,Emerson Electric Co.,EMR,electrical-equipment,industrials
+1356,Eaton Corporation,ETN,electrical-equipment,industrials
+1357,"Allied Motion Technologies, Inc.",AMOT,electrical-equipment,industrials
+1358,II-VI Inc.,IIVI,electrical-equipment,industrials
+1359,"Thermon Group Holdings, Inc.",THR,electrical-equipment,industrials
+1360,"Ballard Power Systems, Inc.",BLDP,electrical-equipment,industrials
+1361,"Plug Power, Inc.",PLUG,electrical-equipment,industrials
+1362,Energous Corporation,WATT,electrical-equipment,industrials
+1363,Rockwell Automation Inc.,ROK,electrical-equipment,industrials
+1364,EnerSys,ENS,electrical-equipment,industrials
+1365,Brady Corp.,BRC,electrical-equipment,industrials
+1366,Carlisle Companies Inc.,CSL,industrial-conglomerates,industrials
+1367,Danaher Corp.,DHR,industrial-conglomerates,industrials
+1368,3M Co.,MMM,industrial-conglomerates,industrials
+1369,General Electric Co.,GE,industrial-conglomerates,industrials
+1370,"Pentair, Inc.",PNR,machinery,industrials
+1371,Dover Corp.,DOV,machinery,industrials
+1372,PACCAR Inc.,PCAR,machinery,industrials
+1373,Mueller Industries Inc.,MLI,machinery,industrials
+1374,Graco Inc.,GGG,machinery,industrials
+1375,Trinity Industries Inc.,TRN,machinery,industrials
+1376,"Valmont Industries, Inc.",VMI,machinery,industrials
+1377,Lindsay Corporation,LNN,machinery,industrials
+1378,Snap-on Inc.,SNA,machinery,industrials
+1379,Chart Industries Inc.,GTLS,machinery,industrials
+1380,DMC Global Inc.,BOOM,machinery,industrials
+1381,Illinois Tool Works Inc.,ITW,machinery,industrials
+1382,Greenbrier Companies,GBX,machinery,industrials
+1383,Barnes Group Inc.,B,machinery,industrials
+1384,"Altra Holdings, Inc.",AIMC,machinery,industrials
+1385,Gorman-Rupp Co.,GRC,machinery,industrials
+1386,Crane Co.,CR,machinery,industrials
+1387,Caterpillar Inc.,CAT,machinery,industrials
+1388,Cummins Inc.,CMI,machinery,industrials
+1389,"Stanley Black & Decker, Inc.",SWK,machinery,industrials
+1390,Lincoln Electric Holdings Inc.,LECO,machinery,industrials
+1391,American Railcar Industries,ARII,machinery,industrials
+1392,IDEX Corporation,IEX,machinery,industrials
+1393,Terex Corp.,TEX,machinery,industrials
+1394,John Bean Technologies Corporation,JBT,machinery,industrials
+1395,Rexnord Corporation,RXN,machinery,industrials
+1396,Kadant Inc,KAI,machinery,industrials
+1397,Fortive Corp.,FTV,machinery,industrials
+1398,"SPX FLOW, Inc.",FLOW,machinery,industrials
+1399,Graham Corporation,GHM,machinery,industrials
+1400,Albany International Corp.,AIN,machinery,industrials
+1401,"Alamo Group, Inc.",ALG,machinery,industrials
+1402,Xylem Inc.,XYL,machinery,industrials
+1403,Wabtec Corporation,WAB,machinery,industrials
+1404,Oshkosh Corporation,OSK,machinery,industrials
+1405,"Proto Labs, Inc.",PRLB,machinery,industrials
+1406,Colfax Corporation,CFX,machinery,industrials
+1407,Timken Co.,TKR,machinery,industrials
+1408,Briggs & Stratton Corp.,BGG,machinery,industrials
+1409,TriMas Corporation,TRS,machinery,industrials
+1410,Tennant Company,TNC,machinery,industrials
+1411,Federal Signal Corp.,FSS,machinery,industrials
+1412,Columbus McKinnon Corporation,CMCO,machinery,industrials
+1413,SPX Corporation,SPXC,machinery,industrials
+1414,Standex International Corp.,SXI,machinery,industrials
+1415,"Global Brass and Copper Holdings, Inc.",BRSS,machinery,industrials
+1416,ITT Corporation,ITT,machinery,industrials
+1417,RBC Bearings Inc.,ROLL,machinery,industrials
+1418,Twin Disc Inc.,TWIN,machinery,industrials
+1419,"Douglas Dynamics, Inc.",PLOW,machinery,industrials
+1420,Ingersoll-Rand Plc,IR,machinery,industrials
+1421,Kennametal Inc.,KMT,machinery,industrials
+1422,AGCO Corporation,AGCO,machinery,industrials
+1423,Harsco Corporation,HSC,machinery,industrials
+1424,"EnPro Industries, Inc.",NPO,machinery,industrials
+1425,"Welbilt, Inc.",WBT,machinery,industrials
+1426,Gates Industrial Corp. PLC,GTES,machinery,industrials
+1427,"Hyster-Yale Materials Handling, Inc.",HY,machinery,industrials
+1428,"Astec Industries, Inc.",ASTE,machinery,industrials
+1429,"Watts Water Technologies, Inc.",WTS,machinery,industrials
+1430,Manitowoc Co. Inc.,MTW,machinery,industrials
+1431,Parker Hannifin Corporation,PH,machinery,industrials
+1432,Middleby Corp.,MIDD,machinery,industrials
+1433,Wabash National Corp.,WNC,machinery,industrials
+1434,WABCO Holdings Inc.,WBC,machinery,industrials
+1435,"CIRCOR International, Inc.",CIR,machinery,industrials
+1436,Titan International Inc.,TWI,machinery,industrials
+1437,"Manitex International, Inc.",MNTX,machinery,industrials
+1438,CNH Industrial N.V.,CNHI,machinery,industrials
+1439,Flowserve Corp.,FLS,machinery,industrials
+1440,The ExOne Company,XONE,machinery,industrials
+1441,"NN, Inc.",NNBR,machinery,industrials
+1442,"Mueller Water Products, Inc.",MWA,machinery,industrials
+1443,"Freightcar America, Inc.",RAIL,machinery,industrials
+1444,Milacron Holdings Corp. ,MCRN,machinery,industrials
+1445,Kornit Digital Ltd.,KRNT,machinery,industrials
+1446,"Meritor, Inc.",MTOR,machinery,industrials
+1447,China Yuchai International Limited,CYD,machinery,industrials
+1448,ESCO Technologies Inc.,ESE,machinery,industrials
+1449,"Woodward, Inc.",WWD,machinery,industrials
+1450,Deere & Company,DE,machinery,industrials
+1451,"Donaldson Company, Inc.",DCI,machinery,industrials
+1452,Nordson Corporation,NDSN,machinery,industrials
+1453,Toro Co.,TTC,machinery,industrials
+1454,Enerpac Tool Group Corp.,EPAC,machinery,industrials
+1455,Navistar International Corp.,NAV,machinery,industrials
+1456,Martin Midstream Partners LP,MMLP,marine,industrials
+1457,Scorpio Bulkers Inc.,SALT,marine,industrials
+1458,Costamare Inc.,CMRE,marine,industrials
+1459,Kirby Corporation,KEX,marine,industrials
+1460,"Matson, Inc.",MATX,marine,industrials
+1461,Navios Maritime Partners L.P.,NMM,marine,industrials
+1462,Teekay Offshore Partners LP,TOO,marine,industrials
+1463,"Safe Bulkers, Inc.",SB,marine,industrials
+1464,Teekay LNG Partners LP.,TGP,marine,industrials
+1465,Diana Shipping Inc.,DSX,marine,industrials
+1466,Navios Maritime Holdings Inc.,NM,marine,industrials
+1467,Frontline Ltd.,FRO,marine,industrials
+1468,Resources Connection Inc.,RGP,professional-services,industrials
+1469,ManpowerGroup,MAN,professional-services,industrials
+1470,Equifax Inc.,EFX,professional-services,industrials
+1471,Robert Half International Inc.,RHI,professional-services,industrials
+1472,"TrueBlue, Inc.",TBI,professional-services,industrials
+1473,Heidrick & Struggles International Inc.,HSII,professional-services,industrials
+1474,TransUnion,TRU,professional-services,industrials
+1475,On Assignment Inc.,ASGN,professional-services,industrials
+1476,"FTI Consulting, Inc.",FCN,professional-services,industrials
+1477,"CBIZ, Inc.",CBZ,professional-services,industrials
+1478,Clarivate Analytics Plc,CCC,professional-services,industrials
+1479,Exponent Inc.,EXPO,professional-services,industrials
+1480,"Insperity, Inc.",NSP,professional-services,industrials
+1481,Nielsen Holdings N.V.,NLSN,professional-services,industrials
+1482,Kforce Inc.,KFRC,professional-services,industrials
+1483,Huron Consulting Group Inc.,HURN,professional-services,industrials
+1484,"Verisk Analytics, Inc.",VRSK,professional-services,industrials
+1485,Mistras Group Inc,MG,professional-services,industrials
+1486,"WageWorks, Inc.",WAGE,professional-services,industrials
+1487,Dun & Bradstreet Corp.,DNB,professional-services,industrials
+1488,Upwork Inc.,UPWK,professional-services,industrials
+1489,Navigant Consulting Inc.,NCI,professional-services,industrials
+1490,GP Strategies Corporation,GPX,professional-services,industrials
+1491,ICF International Inc.,ICFI,professional-services,industrials
+1492,Franklin Covey Company,FC,professional-services,industrials
+1493,"Willdan Group, Inc.",WLDN,professional-services,industrials
+1494,Acacia Research Corporation,ACTG,professional-services,industrials
+1495,Korn Ferry International,KFY,professional-services,industrials
+1496,Marten Transport Ltd.,MRTN,road-and-rail,industrials
+1497,JB Hunt Transport Services Inc.,JBHT,road-and-rail,industrials
+1498,Kansas City Southern,KSU,road-and-rail,industrials
+1499,"Heartland Express, Inc.",HTLD,road-and-rail,industrials
+1500,Canadian Pacific Railway Limited,CP,road-and-rail,industrials
+1501,Knight-Swift Transportation Holdings Inc.,KNX,road-and-rail,industrials
+1502,CSX Corp.,CSX,road-and-rail,industrials
+1503,Landstar System Inc.,LSTR,road-and-rail,industrials
+1504,Union Pacific Corporation,UNP,road-and-rail,industrials
+1505,"Covenant Logistics Group, Inc.",CVLG,road-and-rail,industrials
+1506,Old Dominion Freight Line Inc.,ODFL,road-and-rail,industrials
+1507,Norfolk Southern Corp.,NSC,road-and-rail,industrials
+1508,"Ryder System, Inc.",R,road-and-rail,industrials
+1509,Werner Enterprises Inc.,WERN,road-and-rail,industrials
+1510,"Saia, Inc.",SAIA,road-and-rail,industrials
+1511,"Schneider National, Inc.",SNDR,road-and-rail,industrials
+1512,"Avis Budget Group, Inc.",CAR,road-and-rail,industrials
+1513,"YRC Worldwide, Inc.",YRCW,road-and-rail,industrials
+1514,"Roadrunner Transportation Systems, Inc.",RRTS,road-and-rail,industrials
+1515,Genesee & Wyoming Inc.,GWR,road-and-rail,industrials
+1516,AMERCO,UHAL,road-and-rail,industrials
+1517,"Uber Technologies, Inc.",UBER,road-and-rail,industrials
+1518,"Hertz Global Holdings, Inc.",HTZ,road-and-rail,industrials
+1519,"Lyft, Inc.",LYFT,road-and-rail,industrials
+1520,Fastenal Company,FAST,trading-companies-and-distribution,industrials
+1521,GATX Corp.,GATX,trading-companies-and-distribution,industrials
+1522,"Rush Enterprises, Inc.",RUSHA,trading-companies-and-distribution,industrials
+1523,"W.W. Grainger, Inc.",GWW,trading-companies-and-distribution,industrials
+1524,Watsco Inc.,WSO,trading-companies-and-distribution,industrials
+1525,MSC Industrial Direct Co. Inc.,MSM,trading-companies-and-distribution,industrials
+1526,"Applied Industrial Technologies, Inc.",AIT,trading-companies-and-distribution,industrials
+1527,H&E Equipment Services Inc.,HEES,trading-companies-and-distribution,industrials
+1528,"SiteOne Landscape Supply, Inc.",SITE,trading-companies-and-distribution,industrials
+1529,"United Rentals, Inc.",URI,trading-companies-and-distribution,industrials
+1530,MRC Global Inc.,MRC,trading-companies-and-distribution,industrials
+1531,Aircastle LTD,AYR,trading-companies-and-distribution,industrials
+1532,"Lawson Products, Inc.",LAWS,trading-companies-and-distribution,industrials
+1533,"CAI International, Inc.",CAI,trading-companies-and-distribution,industrials
+1534,NOW Inc.,DNOW,trading-companies-and-distribution,industrials
+1535,Kaman Corporation,KAMN,trading-companies-and-distribution,industrials
+1536,Univar Inc.,UNVR,trading-companies-and-distribution,industrials
+1537,WESCO International Inc.,WCC,trading-companies-and-distribution,industrials
+1538,"Installed Building Products, Inc",IBP,trading-companies-and-distribution,industrials
+1539,Veritiv Corporation,VRTV,trading-companies-and-distribution,industrials
+1540,"DXP Enterprises, Inc.",DXPE,trading-companies-and-distribution,industrials
+1541,Air Lease Corporation,AL,trading-companies-and-distribution,industrials
+1542,AerCap Holdings N.V.,AER,trading-companies-and-distribution,industrials
+1543,Textainer Group Holdings Limited,TGH,trading-companies-and-distribution,industrials
+1544,Beacon Roofing Supply Inc.,BECN,trading-companies-and-distribution,industrials
+1545,"Titan Machinery, Inc.",TITN,trading-companies-and-distribution,industrials
+1546,"GMS, Inc.",GMS,trading-companies-and-distribution,industrials
+1547,"HD Supply Holdings, Inc.",HDS,trading-companies-and-distribution,industrials
+1548,Macquarie Infrastructure Company LLC,MIC,transportation-infrastructure,industrials
+1549,"Wesco Aircraft Holdings, Inc.",WAIR,transportation-infrastructure,industrials
+1550,Calix Inc.,CALX,communications-equipment,information-technology
+1551,Ericsson,ERIC,communications-equipment,information-technology
+1552,Netgear Inc.,NTGR,communications-equipment,information-technology
+1553,Mitel Networks Corporation,MITL,communications-equipment,information-technology
+1554,"F5 Networks, Inc.",FFIV,communications-equipment,information-technology
+1555,Harmonic Inc.,HLIT,communications-equipment,information-technology
+1556,AudioCodes Ltd.,AUDC,communications-equipment,information-technology
+1557,"Juniper Networks, Inc.",JNPR,communications-equipment,information-technology
+1558,"A10 Networks, Inc. ",ATEN,communications-equipment,information-technology
+1559,Extreme Networks Inc.,EXTR,communications-equipment,information-technology
+1560,"Aerohive Networks, Inc.",HIVE - DEFUNCT,communications-equipment,information-technology
+1561,Nokia Corporation,NOK,communications-equipment,information-technology
+1562,Ribbon Communications Inc.,RBBN,communications-equipment,information-technology
+1563,"Motorola Solutions, Inc.",MSI,communications-equipment,information-technology
+1564,"Plantronics, Inc.",PLT,communications-equipment,information-technology
+1565,"L3Harris Technologies, Inc.",LHX,communications-equipment,information-technology
+1566,Lumentum Holdings Inc,LITE,communications-equipment,information-technology
+1567,"Arista Networks, Inc.",ANET,communications-equipment,information-technology
+1568,ADTRAN Inc.,ADTN,communications-equipment,information-technology
+1569,Radware Ltd.,RDWR,communications-equipment,information-technology
+1570,QUALCOMM Incorporated,QCOM,communications-equipment,information-technology
+1571,"Clearfield, Inc.",CLFD,communications-equipment,information-technology
+1572,"InterDigital, Inc.",IDCC,communications-equipment,information-technology
+1573,CommScope Holding Company Inc.,COMM,communications-equipment,information-technology
+1574,EchoStar Corp.,SATS,communications-equipment,information-technology
+1575,Arris Group Inc.,ARRS,communications-equipment,information-technology
+1576,"Applied Optoelectronics, Inc.",AAOI,communications-equipment,information-technology
+1577,Infinera Corporation,INFN,communications-equipment,information-technology
+1578,ViaSat Inc.,VSAT,communications-equipment,information-technology
+1579,"PC-Tel, Inc.",PCTI,communications-equipment,information-technology
+1580,"Oclaro, Inc.",OCLR,communications-equipment,information-technology
+1581,Ubiquiti Inc. ,UI,communications-equipment,information-technology
+1582,"Boingo Wireless, Inc.",WIFI,communications-equipment,information-technology
+1583,"Cisco Systems, Inc.",CSCO,communications-equipment,information-technology
+1584,"Sierra Wireless, Inc.",SWIR,communications-equipment,information-technology
+1585,"Palo Alto Networks, Inc.",PANW,communications-equipment,information-technology
+1586,EMCORE Corporation,EMKR,communications-equipment,information-technology
+1587,Finisar Corp.,FNSR,communications-equipment,information-technology
+1588,CIENA Corp.,CIEN,communications-equipment,information-technology
+1589,CalAmp Corp.,CAMP,communications-equipment,information-technology
+1590,Comtech Telecommunications Corp.,CMTL,communications-equipment,information-technology
+1591,"USA Technologies, Inc.",USAT,computers-and-peripherals,information-technology
+1592,Logitech International SA,LOGI,computers-and-peripherals,information-technology
+1593,Seagate Technology PLC,STX,computers-and-peripherals,information-technology
+1594,"Canon, Inc. ADR",CAJ,computers-and-peripherals,information-technology
+1595,"Electronics for Imaging, Inc.",EFII,computers-and-peripherals,information-technology
+1596,"Intevac, Inc.",IVAC,computers-and-peripherals,information-technology
+1597,Xerox Corp.,XRX,computers-and-peripherals,information-technology
+1598,NCR Corp.,NCR,computers-and-peripherals,information-technology
+1599,Cray Inc.,CRAY,computers-and-peripherals,information-technology
+1600,Diebold Nixdorf Incorporated,DBD,computers-and-peripherals,information-technology
+1601,Celestica Inc.,CLS,computers-and-peripherals,information-technology
+1602,Western Digital Corp.,WDC,computers-and-peripherals,information-technology
+1603,KEMET Corp.,KEM,computers-and-peripherals,information-technology
+1604,Apple Inc.,AAPL,computers-and-peripherals,information-technology
+1605,Ceragon Networks Ltd.,CRNT,computers-and-peripherals,information-technology
+1606,Maxwell Technologies Inc.,MXWL,computers-and-peripherals,information-technology
+1607,GoPro,GPRO,computers-and-peripherals,information-technology
+1608,3D Systems Corp.,DDD,computers-and-peripherals,information-technology
+1609,Synaptics Inc.,SYNA,computers-and-peripherals,information-technology
+1610,Quantum Corporation,QTM,computers-and-peripherals,information-technology
+1611,"USA Technologies, Inc.",USAT,computers-and-peripherals,information-technology
+1612,Stratasys Inc.,SSYS,computers-and-peripherals,information-technology
+1613,NICE Systems Ltd.,NICE,computers-and-peripherals,information-technology
+1614,Hewlett-Packard Company,HPQ,computers-and-peripherals,information-technology
+1615,Pure Storage Inc.,PSTG,computers-and-peripherals,information-technology
+1616,Dell Technologies Inc. (Class C),DELL,computers-and-peripherals,information-technology
+1617,"NetApp, Inc.",NTAP,computers-and-peripherals,information-technology
+1618,Hewlett Packard Enterprise Co,HPE,computers-and-peripherals,information-technology
+1619,BlackBerry,BB,computers-and-peripherals,information-technology
+1620,Badger Meter Inc.,BMI,electronic-equip-dot-instruments,information-technology
+1621,Amphenol Corporation,APH,electronic-equip-dot-instruments,information-technology
+1622,Corning Inc.,GLW,electronic-equip-dot-instruments,information-technology
+1623,Anixter International Inc.,AXE,electronic-equip-dot-instruments,information-technology
+1624,Electro Scientific Industries Inc.,ESIO,electronic-equip-dot-instruments,information-technology
+1625,TE Connectivity Ltd.,TEL,electronic-equip-dot-instruments,information-technology
+1626,"Belden, Inc.",BDC,electronic-equip-dot-instruments,information-technology
+1627,Littelfuse Inc.,LFUS,electronic-equip-dot-instruments,information-technology
+1628,Cognex Corporation,CGNX,electronic-equip-dot-instruments,information-technology
+1629,Plexus Corp.,PLXS,electronic-equip-dot-instruments,information-technology
+1630,TTM Technologies Inc.,TTMI,electronic-equip-dot-instruments,information-technology
+1631,Avnet Inc.,AVT,electronic-equip-dot-instruments,information-technology
+1632,FARO Technologies Inc.,FARO,electronic-equip-dot-instruments,information-technology
+1633,Benchmark Electronics Inc.,BHE,electronic-equip-dot-instruments,information-technology
+1634,"Arrow Electronics, Inc.",ARW,electronic-equip-dot-instruments,information-technology
+1635,CTS Corporation,CTS,electronic-equip-dot-instruments,information-technology
+1636,"OSI Systems, Inc.",OSIS,electronic-equip-dot-instruments,information-technology
+1637,Universal Display Corporation,OLED,electronic-equip-dot-instruments,information-technology
+1638,Flextronics International Ltd.,FLEX,electronic-equip-dot-instruments,information-technology
+1639,Knowles Corp,KN,electronic-equip-dot-instruments,information-technology
+1640,National Instruments Corporation,NATI,electronic-equip-dot-instruments,information-technology
+1641,Control4 Corporation,CTRL,electronic-equip-dot-instruments,information-technology
+1642,Rogers Corporation,ROG,electronic-equip-dot-instruments,information-technology
+1643,IPG Photonics Corporation,IPGP,electronic-equip-dot-instruments,information-technology
+1644,"FLIR Systems, Inc.",FLIR,electronic-equip-dot-instruments,information-technology
+1645,"Itron, Inc.",ITRI,electronic-equip-dot-instruments,information-technology
+1646,CDW Corporation,CDW,electronic-equip-dot-instruments,information-technology
+1647,Fabrinet,FN,electronic-equip-dot-instruments,information-technology
+1648,Zebra Technologies Corp.,ZBRA,electronic-equip-dot-instruments,information-technology
+1649,Vishay Intertechnology Inc.,VSH,electronic-equip-dot-instruments,information-technology
+1650,Orbotech Ltd.,ORBK,electronic-equip-dot-instruments,information-technology
+1651,Insight Enterprises Inc.,NSIT,electronic-equip-dot-instruments,information-technology
+1652,"Vishay Precision Group, Inc.",VPG,electronic-equip-dot-instruments,information-technology
+1653,RadiSys Corporation,RSYS,electronic-equip-dot-instruments,information-technology
+1654,Fitbit Inc,FIT,electronic-equip-dot-instruments,information-technology
+1655,Trimble Inc,TRMB,electronic-equip-dot-instruments,information-technology
+1656,"ScanSource, Inc.",SCSC,electronic-equip-dot-instruments,information-technology
+1657,Coherent Inc.,COHR,electronic-equip-dot-instruments,information-technology
+1658,Sanmina-SCI Corp.,SANM,electronic-equip-dot-instruments,information-technology
+1659,"Dolby Laboratories, Inc.",DLB,electronic-equip-dot-instruments,information-technology
+1660,Keysight Technologies Inc.,KEYS,electronic-equip-dot-instruments,information-technology
+1661,Tech Data Corp.,TECD,electronic-equip-dot-instruments,information-technology
+1662,Methode Electronics Inc.,MEI,electronic-equip-dot-instruments,information-technology
+1663,MTS Systems Corp.,MTSC,electronic-equip-dot-instruments,information-technology
+1664,Jabil Inc.,JBL,electronic-equip-dot-instruments,information-technology
+1665,"58.com, Inc.",WUBA,internet-software-and-services,information-technology
+1666,Snap Inc.,SNAP,internet-software-and-services,information-technology
+1667,Brightcove Inc.,BCOV,internet-software-and-services,information-technology
+1668,"LogMeIn, Inc.",LOGM,internet-software-and-services,information-technology
+1669,"VeriSign, Inc.",VRSN,internet-software-and-services,information-technology
+1670,Twilio Inc,TWLO,internet-software-and-services,information-technology
+1671,TriNet Group,TNET,internet-software-and-services,information-technology
+1672,"Shutterstock, Inc.",SSTK,internet-software-and-services,information-technology
+1673,"Akamai Technologies, Inc.",AKAM,internet-software-and-services,information-technology
+1674,CoStar Group Inc.,CSGP,internet-software-and-services,information-technology
+1675,Yandex N.V.,YNDX,internet-software-and-services,information-technology
+1676,Criteo S.A.,CRTO,internet-software-and-services,information-technology
+1677,eBay Inc.,EBAY,internet-software-and-services,information-technology
+1678,GrubHub Inc.,GRUB,internet-software-and-services,information-technology
+1679,"Etsy, Inc.",ETSY,internet-software-and-services,information-technology
+1680,"Pinterest, Inc.",PINS,internet-software-and-services,information-technology
+1681,"Equinix, Inc.",EQIX,internet-software-and-services,information-technology
+1682,"SPS Commerce, Inc.",SPSC,internet-software-and-services,information-technology
+1683,NIC Inc.,EGOV,internet-software-and-services,information-technology
+1684,"QuinStreet, Inc.",QNST,internet-software-and-services,information-technology
+1685,Spotify Technology S.A.,SPOT,internet-software-and-services,information-technology
+1686,Perficient Inc.,PRFT,internet-software-and-services,information-technology
+1687,"Care.com, Inc.",CRCM,internet-software-and-services,information-technology
+1688,MiX Telematics Limited,MIXT,internet-software-and-services,information-technology
+1689,Alphabet Inc.,GOOGL,internet-software-and-services,information-technology
+1690,"Twitter, Inc.",TWTR,internet-software-and-services,information-technology
+1691,Facebook,FB,internet-software-and-services,information-technology
+1692,LivePerson Inc.,LPSN,internet-software-and-services,information-technology
+1693,"Five9, Inc.",FIVN,internet-software-and-services,information-technology
+1694,Bandwidth Inc.,BAND,internet-software-and-services,information-technology
+1695,Leaf Group Ltd,LEAF,internet-software-and-services,information-technology
+1696,Shaw Communications Inc,SJR,internet-software-and-services,information-technology
+1697,"Endurance International Group Holdings, Inc.",EIGI,internet-software-and-services,information-technology
+1698,"PayPal Holdings, Inc.",PYPL,internet-software-and-services,information-technology
+1699,"Pandora Media, Inc.",P,internet-software-and-services,information-technology
+1700,Mimecast Limited,MIME,internet-software-and-services,information-technology
+1701,"j2 Global Communications, Inc.",JCOM,internet-software-and-services,information-technology
+1702,"Instructure, Inc.",INST,internet-software-and-services,information-technology
+1703,"Cardlytics, Inc.",CDLX,internet-software-and-services,information-technology
+1704,"EverQuote, Inc.",EVER,internet-software-and-services,information-technology
+1705,OneSpan Inc.,OSPN,internet-software-and-services,information-technology
+1706,"MINDBODY, Inc.",MB,internet-software-and-services,information-technology
+1707,"SendGrid, Inc.",SEND,internet-software-and-services,information-technology
+1708,"The Meet Group, Inc.",MEET,internet-software-and-services,information-technology
+1709,Match Group Inc.,MTCH,internet-software-and-services,information-technology
+1710,"Mercadolibre, Inc.",MELI,internet-software-and-services,information-technology
+1711,GoDaddy Inc.,GDDY,internet-software-and-services,information-technology
+1712,"Q2 Holdings, Inc.",QTWO,internet-software-and-services,information-technology
+1713,"TechTarget, Inc.",TTGT,internet-software-and-services,information-technology
+1714,"DHI Group, Inc.",DHX,internet-software-and-services,information-technology
+1715,ChannelAdvisor Corporation,ECOM,internet-software-and-services,information-technology
+1716,"Yelp, Inc.",YELP,internet-software-and-services,information-technology
+1717,"Zillow Group, Inc.",ZG,internet-software-and-services,information-technology
+1718,Trade Desk Inc.,TTD,internet-software-and-services,information-technology
+1719,Stamps.com Inc.,STMP,internet-software-and-services,information-technology
+1720,IAC/InterActiveCorp,IAC,internet-software-and-services,information-technology
+1721,"New Relic, Inc.",NEWR,internet-software-and-services,information-technology
+1722,"Dropbox, Inc. ",DBX,internet-software-and-services,information-technology
+1723,ANGI Homeservices Inc.,ANGI,internet-software-and-services,information-technology
+1724,Redfin Corporation,RDFN,internet-software-and-services,information-technology
+1725,"Alarm.Com Holdings, Inc.",ALRM,internet-software-and-services,information-technology
+1726,"Cornerstone OnDemand, Inc.",CSOD,internet-software-and-services,information-technology
+1727,"Hortonworks, Inc.",HDP,internet-software-and-services,information-technology
+1728,"TrueCar, Inc.",TRUE,internet-software-and-services,information-technology
+1729,"Benefitfocus, Inc.",BNFT,internet-software-and-services,information-technology
+1730,"Envestnet, Inc.",ENV,internet-software-and-services,information-technology
+1731,Global Eagle Entertainment Inc.,ENT,internet-software-and-services,information-technology
+1732,Quotient Technology Inc,QUOT,internet-software-and-services,information-technology
+1733,"CarGurus, Inc.",CARG,internet-software-and-services,information-technology
+1734,"Amber Road, Inc.",AMBR,internet-software-and-services,information-technology
+1735,"Eventbrite, Inc.",EB,internet-software-and-services,information-technology
+1736,Gogo Inc.,GOGO,internet-software-and-services,information-technology
+1737,"InfoSpace, Inc.",BCOR,internet-software-and-services,information-technology
+1738,"AppFolio, Inc. ",APPF,internet-software-and-services,information-technology
+1739,"GTT Communications, Inc.",GTT,internet-software-and-services,information-technology
+1740,"58.com, Inc.",WUBA,internet-software-and-services,information-technology
+1741,Wix.com Ltd.,WIX,internet-software-and-services,information-technology
+1742,Sohu.com Inc.,SOHU,internet-software-and-services,information-technology
+1743,"Baidu, Inc.",BIDU,internet-software-and-services,information-technology
+1744,JOYY Inc.,YY,internet-software-and-services,information-technology
+1745,Sea Limited,SE,internet-software-and-services,information-technology
+1746,"NetEase.com, Inc.",NTES,internet-software-and-services,information-technology
+1747,Baozun Inc.,BZUN,internet-software-and-services,information-technology
+1748,Nutanix Inc,NTNX,internet-software-and-services,information-technology
+1749,"21Vianet Group, Inc.",VNET,internet-software-and-services,information-technology
+1750,Momo Inc.,MOMO,internet-software-and-services,information-technology
+1751,"Box, Inc.",BOX,internet-software-and-services,information-technology
+1752,Sina Corp.,SINA,internet-software-and-services,information-technology
+1753,Weibo Corporation,WB,internet-software-and-services,information-technology
+1754,"Okta, Inc.",OKTA,internet-software-and-services,information-technology
+1755,Snowflake Inc.,SNOW,internet-software-and-services,information-technology
+1756,Bitauto Holdings LTD,BITA,internet-software-and-services,information-technology
+1757,"DocuSign, Inc.",DOCU,internet-software-and-services,information-technology
+1758,Cloudera Inc,CLDR,internet-software-and-services,information-technology
+1759,"Yext, Inc.",YEXT,internet-software-and-services,information-technology
+1760,"GTT Communications, Inc.",GTT,internet-software-and-services,information-technology
+1761,Coupa Software Inc,COUP,internet-software-and-services,information-technology
+1762,"Liquidity Services, Inc.",LQDT,internet-software-and-services,information-technology
+1763,"MongoDB, Inc.",MDB,internet-software-and-services,information-technology
+1764,"Slack Technologies, Inc.",WORK,internet-software-and-services,information-technology
+1765,Paychex Inc.,PAYX,it-services,information-technology
+1766,Wipro Limited,WIT,it-services,information-technology
+1767,Infosys Limited,INFY,it-services,information-technology
+1768,WNS (Holdings) Limited,WNS,it-services,information-technology
+1769,International Business Machines Corp.,IBM,it-services,information-technology
+1770,"Limelight Networks, Inc.",LLNW,it-services,information-technology
+1771,First Data Corp,FDC,it-services,information-technology
+1772,Unisys Corporation,UIS,it-services,information-technology
+1773,"Fiserv, Inc.",FISV,it-services,information-technology
+1774,Euronet Worldwide Inc.,EEFT,it-services,information-technology
+1775,Mastercard Incorporated,MA,it-services,information-technology
+1776,"Automatic Data Processing, Inc.",ADP,it-services,information-technology
+1777,"Visa, Inc.",V,it-services,information-technology
+1778,Cognizant Technology Solutions Corp.,CTSH,it-services,information-technology
+1779,"Total System Services, Inc.",TSS,it-services,information-technology
+1780,CACI International Inc.,CACI,it-services,information-technology
+1781,ServiceSource Corporation,SREV,it-services,information-technology
+1782,"Fastly, Inc.",FSLY,it-services,information-technology
+1783,Alliance Data Systems Corporation,ADS,it-services,information-technology
+1784,Global Payments Inc.,GPN,it-services,information-technology
+1785,"Fidelity National Information Services, Inc.",FIS,it-services,information-technology
+1786,WEX Inc.,WEX,it-services,information-technology
+1787,"Exlservice Holdings, Inc.",EXLS,it-services,information-technology
+1788,Internap Corporation,INAP,it-services,information-technology
+1789,"EVERTEC, Inc.",EVTC,it-services,information-technology
+1790,Western Union Co.,WU,it-services,information-technology
+1791,Cardtronics plc,CATM,it-services,information-technology
+1792,Forrester Research Inc.,FORR,it-services,information-technology
+1793,StoneCo Ltd.,STNE,it-services,information-technology
+1794,Booz Allen Hamilton Inc.,BAH,it-services,information-technology
+1795,Broadridge Financial Solutions Inc.,BR,it-services,information-technology
+1796,Moneygram International Inc.,MGI,it-services,information-technology
+1797,"Leidos Holdings, Inc.",LDOS,it-services,information-technology
+1798,Genpact Ltd.,G,it-services,information-technology
+1799,"The Hackett Group, Inc.",HCKT,it-services,information-technology
+1800,Gartner Inc.,IT,it-services,information-technology
+1801,Virtusa  Corp.,VRTU,it-services,information-technology
+1802,Interxion Holding NV,INXN,it-services,information-technology
+1803,"CSG International, Inc.",CSGS,it-services,information-technology
+1804,Jack Henry & Associates Inc.,JKHY,it-services,information-technology
+1805,TeleTech Holdings Inc.,TTEC,it-services,information-technology
+1806,"Sykes Enterprises, Incorporated",SYKE,it-services,information-technology
+1807,Epam Systems Inc,EPAM,it-services,information-technology
+1808,"Worldpay, Inc.",WP,it-services,information-technology
+1809,Square Inc.,SQ,it-services,information-technology
+1810,"Alteryx, Inc.",AYX,it-services,information-technology
+1811,Teradata Corporation,TDC,it-services,information-technology
+1812,"FleetCor Technologies, Inc.",FLT,it-services,information-technology
+1813,ManTech International Corporation,MANT,it-services,information-technology
+1814, DXC Technology Co.,DXC,it-services,information-technology
+1815,"Verra Mobility, Inc.",VRRM,it-services,information-technology
+1816,"Switch, Inc.",SWCH,it-services,information-technology
+1817,Sabre Corporation,SABR,it-services,information-technology
+1818,"PFSweb, Inc.",PFSW,it-services,information-technology
+1819,"Black Knight, Inc.",BKI,it-services,information-technology
+1820,"LiveRamp Holdings, Inc.",RAMP,it-services,information-technology
+1821,Repay Holdings Corp.,RPAY,it-services,information-technology
+1822,Amdocs Ltd.,DOX,it-services,information-technology
+1823,Perspecta Inc.,PRSP,it-services,information-technology
+1824,"Luxoft Holding, Inc.",LXFT,it-services,information-technology
+1825,"MAXIMUS, Inc.",MMS,it-services,information-technology
+1826,"i3 Verticals, Inc.",IIIV,it-services,information-technology
+1827,Science Applications International Corporation,SAIC,it-services,information-technology
+1828,Accenture plc,ACN,it-services,information-technology
+1829,Paychex Inc.,PAYX,it-services,information-technology
+1830,ASML Holding NV,ASML,semiconductors,information-technology
+1831,Taiwan Semiconductor Manufacturing Company Ltd.,TSM,semiconductors,information-technology
+1832,Texas Instruments Inc.,TXN,semiconductors,information-technology
+1833,Teradyne Inc.,TER,semiconductors,information-technology
+1834,Lam Research Corporation,LRCX,semiconductors,information-technology
+1835,Xilinx Inc.,XLNX,semiconductors,information-technology
+1836,"Mellanox Technologies, Ltd.",MLNX,semiconductors,information-technology
+1837,NVE Corporation,NVEC,semiconductors,information-technology
+1838,STMicroelectronics NV,STM,semiconductors,information-technology
+1839,"Entegris, Inc.",ENTG,semiconductors,information-technology
+1840,Intel Corporation,INTC,semiconductors,information-technology
+1841,Cypress Semiconductor Corporation,CY,semiconductors,information-technology
+1842,NXP Semiconductors NV,NXPI,semiconductors,information-technology
+1843,"Integrated Device Technology, Inc.",IDTI,semiconductors,information-technology
+1844,"Amkor Technology, Inc.",AMKR,semiconductors,information-technology
+1845,"Advanced Micro Devices, Inc.",AMD,semiconductors,information-technology
+1846,"First Solar, Inc.",FSLR,semiconductors,information-technology
+1847,Maxim Integrated Products Inc.,MXIM,semiconductors,information-technology
+1848,MKS Instruments Inc.,MKSI,semiconductors,information-technology
+1849,Veeco Instruments Inc.,VECO,semiconductors,information-technology
+1850,Lattice Semiconductor Corporation,LSCC,semiconductors,information-technology
+1851,Silicon Laboratories Inc.,SLAB,semiconductors,information-technology
+1852,Cree Inc.,CREE,semiconductors,information-technology
+1853,SunPower Corporation,SPWR,semiconductors,information-technology
+1854,KLA-Tencor Corporation,KLAC,semiconductors,information-technology
+1855,"Ultra Clean Holdings, Inc.",UCTT,semiconductors,information-technology
+1856,FormFactor Inc.,FORM,semiconductors,information-technology
+1857,AXT Inc,AXTI,semiconductors,information-technology
+1858,"Cohu, Inc.",COHU,semiconductors,information-technology
+1859,United Microelectronics Corp. ADR,UMC,semiconductors,information-technology
+1860,Inphi Corporation,IPHI,semiconductors,information-technology
+1861,Monolithic Power Systems Inc.,MPWR,semiconductors,information-technology
+1862,Power Integrations Inc.,POWI,semiconductors,information-technology
+1863,"Pixelworks, Inc.",PXLW,semiconductors,information-technology
+1864,ON Semiconductor Corp.,ON,semiconductors,information-technology
+1865,"DSP Group, Inc.",DSPG,semiconductors,information-technology
+1866,Skyworks Solutions Inc.,SWKS,semiconductors,information-technology
+1867,"SolarEdge Technologies, Inc.",SEDG,semiconductors,information-technology
+1868,Cirrus Logic Inc.,CRUS,semiconductors,information-technology
+1869,Silicon Motion Technology Corp.,SIMO,semiconductors,information-technology
+1870,Rambus Inc.,RMBS,semiconductors,information-technology
+1871,Onto Innovation Inc.,ONTO,semiconductors,information-technology
+1872,NeoPhotonics Corp,NPTN,semiconductors,information-technology
+1873,"Ichor Holdings, Ltd.",ICHR,semiconductors,information-technology
+1874,"QorvoTM, Inc.",QRVO,semiconductors,information-technology
+1875,"Advanced Energy Industries, Inc.",AEIS,semiconductors,information-technology
+1876,CEVA Inc.,CEVA,semiconductors,information-technology
+1877,Microchip Technology Inc.,MCHP,semiconductors,information-technology
+1878,"MACOM Technology Solutions Holdings, Inc.",MTSI,semiconductors,information-technology
+1879,"MaxLinear, Inc",MXL,semiconductors,information-technology
+1880,"Axcelis Technologies, Inc.",ACLS,semiconductors,information-technology
+1881,PDF Solutions Inc.,PDFS,semiconductors,information-technology
+1882,Alpha and Omega Semiconductor Limited,AOSL,semiconductors,information-technology
+1883,"Rudolph Technologies, Inc.",RTEC,semiconductors,information-technology
+1884,Diodes Incorporated,DIOD,semiconductors,information-technology
+1885,Xperi Corporation,XPER,semiconductors,information-technology
+1886,"Acacia Communications, Inc.",ACIA,semiconductors,information-technology
+1887,Brooks Automation Inc.,BRKS,semiconductors,information-technology
+1888,"CMC Materials, Inc.",CCMP,semiconductors,information-technology
+1889,"Himax Technologies, Inc.",HIMX,semiconductors,information-technology
+1890,Tower Semiconductor Ltd.,TSEM,semiconductors,information-technology
+1891,Applied Materials Inc.,AMAT,semiconductors,information-technology
+1892,NVIDIA Corporation,NVDA,semiconductors,information-technology
+1893,Kulicke & Soffa Industries Inc.,KLIC,semiconductors,information-technology
+1894,Canadian Solar Inc.,CSIQ,semiconductors,information-technology
+1895,DAQO New Energy Corp.,DQ,semiconductors,information-technology
+1896,"Ambarella, Inc.",AMBA,semiconductors,information-technology
+1897,Analog Devices Inc.,ADI,semiconductors,information-technology
+1898,Semtech Corp.,SMTC,semiconductors,information-technology
+1899,Marvell Technology Group Ltd.,MRVL,semiconductors,information-technology
+1900,JinkoSolar Holding Company Limited,JKS,semiconductors,information-technology
+1901,Photronics Inc.,PLAB,semiconductors,information-technology
+1902,Broadcom Limited,AVGO,semiconductors,information-technology
+1903,Cadence Design Systems Inc.,CDNS,software,information-technology
+1904,"Citrix Systems, Inc.",CTXS,software,information-technology
+1905,Check Point Software Technologies Ltd.,CHKP,software,information-technology
+1906,"Manhattan Associates, Inc.",MANH,software,information-technology
+1907,"Ellie Mae, Inc. ",ELLI,software,information-technology
+1908,VARONIS SYSTEMS INC,VRNS,software,information-technology
+1909,"CommVault Systems, Inc.",CVLT,software,information-technology
+1910,Microsoft Corporation,MSFT,software,information-technology
+1911,FireEye Inc.,FEYE,software,information-technology
+1912,"Ultimate Software Group, Inc.",ULTI,software,information-technology
+1913,2U Inc,TWOU,software,information-technology
+1914,MicroStrategy Inc.,MSTR,software,information-technology
+1915,"SolarWinds, Inc.",SWI,software,information-technology
+1916,"Dynatrace, Inc.",DT,software,information-technology
+1917,"ServiceNow, Inc.",NOW,software,information-technology
+1918,"SS&C Technologies Holdings, Inc.",SSNC,software,information-technology
+1919,PTC Inc.,PTC,software,information-technology
+1920,Blackbaud Inc.,BLKB,software,information-technology
+1921,Pegasystems Inc.,PEGA,software,information-technology
+1922,"Avid Technology, Inc.",AVID,software,information-technology
+1923,Digimarc Corporation,DMRC,software,information-technology
+1924,"MobileIron, Inc.",MOBL,software,information-technology
+1925,Shopify Inc.,SHOP,software,information-technology
+1926,"NetScout Systems, Inc.",NTCT,software,information-technology
+1927,Attunity Ltd.,ATTU,software,information-technology
+1928,"Activision Blizzard, Inc.",ATVI,software,information-technology
+1929,Fortinet Inc.,FTNT,software,information-technology
+1930,Atlassian Corporation Plc,TEAM,software,information-technology
+1931,"Zendesk, Inc.",ZEN,software,information-technology
+1932,"Proofpoint, Inc.",PFPT,software,information-technology
+1933,TiVo Corp.,TIVO,software,information-technology
+1934,"PROS Holdings, Inc.",PRO,software,information-technology
+1935,"BlackLine, Inc.",BL,software,information-technology
+1936,"CDK Global, Inc.",CDK,software,information-technology
+1937,"Tableau Software, Inc.",DATA,software,information-technology
+1938,Allot Communications Ltd.,ALLT,software,information-technology
+1939,Zynga Inc. - Class A,ZNGA,software,information-technology
+1940,"Paycom Software, Inc.",PAYC,software,information-technology
+1941,"Qualys, Inc.",QLYS,software,information-technology
+1942,CA Technologies,CA,software,information-technology
+1943,"Tyler Technologies, Inc.",TYL,software,information-technology
+1944,"Ansys, Inc.",ANSS,software,information-technology
+1945,"Rapid7, Inc.",RPD,software,information-technology
+1946,ePlus inc.,PLUS,software,information-technology
+1947,Workiva Inc.,WK,software,information-technology
+1948,JFrog Ltd.,FROG,software,information-technology
+1949,Ping Identity Holding Corp.,PING,software,information-technology
+1950,"ACI Worldwide, Inc.",ACIW,software,information-technology
+1951,Sapiens International Corporation N.V.,SPNS,software,information-technology
+1952,SVMK Inc.,SVMK,software,information-technology
+1953,Electronic Arts Inc.,EA,software,information-technology
+1954,Take-Two Interactive Software Inc.,TTWO,software,information-technology
+1955,NortonLifeLock Inc.,NLOK,software,information-technology
+1956,"Hubspot, Inc.",HUBS,software,information-technology
+1957,Aspen Technology Inc.,AZPN,software,information-technology
+1958,Glu Mobile Inc,GLUU,software,information-technology
+1959,Imperva Inc,IMPV,software,information-technology
+1960,Bottomline Technologies Inc.,EPAY,software,information-technology
+1961,"Mitek Systems, Inc.",MITK,software,information-technology
+1962,Paylocity Holding Corp,PCTY,software,information-technology
+1963,"RealPage, Inc.",RP,software,information-technology
+1964,"SailPoint Technologies Holdings, Inc.",SAIL,software,information-technology
+1965,Immersion Corporation,IMMR,software,information-technology
+1966,"Cloudflare, Inc.",NET,software,information-technology
+1967,Altair Engineering Inc.,ALTR,software,information-technology
+1968,"ForeScout Technologies, Inc.",FSCT,software,information-technology
+1969,"Everbridge, Inc.",EVBG,software,information-technology
+1970,Pluralsight,PS,software,information-technology
+1971,"Avalara, Inc.",AVLR,software,information-technology
+1972,"Ceridian HCM Holding, Inc.",CDAY,software,information-technology
+1973,"Upland Software, Inc.",UPLD,software,information-technology
+1974,"Bill.com Holdings, Inc.",BILL,software,information-technology
+1975,Appian Corp.,APPN,software,information-technology
+1976,Monotype Imaging Holdings Inc.,TYPE,software,information-technology
+1977,Magnite Inc.,MGNI,software,information-technology
+1978,Talend S.A.,TLND,software,information-technology
+1979,Zix Corporation,ZIXI,software,information-technology
+1980,"ShotSpotter, Inc.",SSTI,software,information-technology
+1981,Cyberark Software LTD,CYBR,software,information-technology
+1982,Fair Isaac Corp.,FICO,software,information-technology
+1983,"Datadog, Inc.",DDOG,software,information-technology
+1984,"Carbonite, Inc.",CARB,software,information-technology
+1985,"Model N, Inc.",MODN,software,information-technology
+1986,"Rosetta Stone, Inc.",RST,software,information-technology
+1987,Tufin Software Technologies Ltd.,TUFN,software,information-technology
+1988,Globant S.A.,GLOB,software,information-technology
+1989,Palantir Technologies Inc.,PLTR,software,information-technology
+1990,"Nuance Communications, Inc.",NUAN,software,information-technology
+1991,Opera Ltd.,OPRA,software,information-technology
+1992,"Workday, Inc.",WDAY,software,information-technology
+1993,Intuit Inc.,INTU,software,information-technology
+1994,"Anaplan, Inc.",PLAN,software,information-technology
+1995,"VMware, Inc.",VMW,software,information-technology
+1996,"Autodesk, Inc.",ADSK,software,information-technology
+1997,QAD Inc.,QADA,software,information-technology
+1998,"Zoom Video Communications, Inc.",ZM,software,information-technology
+1999,Salesforce.com,CRM,software,information-technology
+2000,"Splunk, Inc.",SPLK,software,information-technology
+2001,Synopsys Inc.,SNPS,software,information-technology
+2002,"Zscaler, Inc.",ZS,software,information-technology
+2003,Verint Systems Inc.,VRNT,software,information-technology
+2004,"CrowdStrike Holdings, Inc.",CRWD,software,information-technology
+2005,Elastic N.V.,ESTC,software,information-technology
+2006,"Zuora, Inc.",ZUO,software,information-technology
+2007,"PagerDuty, Inc.",PD,software,information-technology
+2008,Smartsheet Inc.,SMAR,software,information-technology
+2009,Guidewire Software Inc,GWRE,software,information-technology
+2010,Adobe Systems Inc.,ADBE,software,information-technology
+2011,"Asana, Inc.",ASAN,software,information-technology
+2012,Oracle Corporation,ORCL,software,information-technology
+2013,"Pivotal Software, Inc.",PVTL,software,information-technology
+2014,"Red Hat, Inc.",RHT,software,information-technology
+2015,FactSet Research Systems Inc.,FDS,software,information-technology
+2016,RPM International Inc.,RPM,chemicals,materials
+2017,OMNOVA Solutions Inc.,OMN,chemicals,materials
+2018,Sensient Technologies Corporation,SXT,chemicals,materials
+2019,PPG Industries Inc.,PPG,chemicals,materials
+2020,Ingevity Corp.,NGVT,chemicals,materials
+2021,Stepan Company,SCL,chemicals,materials
+2022,Axalta Coating Systems Ltd.,AXTA,chemicals,materials
+2023,"Hawkins, Inc.",HWKN,chemicals,materials
+2024,Dow Inc.,DOW,chemicals,materials
+2025,Celanese Corp.,CE,chemicals,materials
+2026,Koppers Holdings Inc.,KOP,chemicals,materials
+2027,The Sherwin-Williams Company,SHW,chemicals,materials
+2028,Ecolab Inc.,ECL,chemicals,materials
+2029,Element Solutions Inc.,ESI,chemicals,materials
+2030,W.R. Grace & Co.,GRA,chemicals,materials
+2031,Valvoline Inc,VVV,chemicals,materials
+2032,Kraton Corporation,KRA,chemicals,materials
+2033,NewMarket Corp.,NEU,chemicals,materials
+2034,Tronox Limited,TROX,chemicals,materials
+2035,Methanex Corp.,MEOH,chemicals,materials
+2036,Huntsman Corporation,HUN,chemicals,materials
+2037,"DuPont de Nemours, Inc.",DD,chemicals,materials
+2038,Eastman Chemical Co.,EMN,chemicals,materials
+2039,Minerals Technologies Inc.,MTX,chemicals,materials
+2040,LyondellBasell Industries NV,LYB,chemicals,materials
+2041,FMC Corp.,FMC,chemicals,materials
+2042,The Mosaic Company,MOS,chemicals,materials
+2043,"Intrepid Potash, Inc.",IPI,chemicals,materials
+2044,"CVR Partners, LP",UAN,chemicals,materials
+2045,Avient Corporation,AVNT,chemicals,materials
+2046,Westlake Chemical Corp.,WLK,chemicals,materials
+2047,Innophos Holdings Inc,IPHS,chemicals,materials
+2048,Rayonier Advanced Materials Inc.,RYAM,chemicals,materials
+2049,Trecora Resources,TREC,chemicals,materials
+2050,Innospec Inc.,IOSP,chemicals,materials
+2051,The Chemours Company,CC,chemicals,materials
+2052,The Scotts Miracle-Gro Company,SMG,chemicals,materials
+2053,Albemarle Corp.,ALB,chemicals,materials
+2054,Olin Corp.,OLN,chemicals,materials
+2055,"CF Industries Holdings, Inc.",CF,chemicals,materials
+2056,Kronos Worldwide Inc.,KRO,chemicals,materials
+2057,Amyris Biotechnologies Inc.,AMRS,chemicals,materials
+2058,Linde plc,LIN,chemicals,materials
+2059,LSB Industries Inc.,LXU,chemicals,materials
+2060,Quaker Chemical Corporation,KWR,chemicals,materials
+2061,Trinseo S.A.,TSE,chemicals,materials
+2062,Tredegar Corp.,TG,chemicals,materials
+2063,International Flavors & Fragrances Inc.,IFF,chemicals,materials
+2064,American Vanguard Corp.,AVD,chemicals,materials
+2065,Ashland Global Holdings Inc.,ASH,chemicals,materials
+2066,Air Products & Chemicals Inc.,APD,chemicals,materials
+2067,Chemical & Mining Co. of Chile Inc.,SQM,chemicals,materials
+2068,Cabot Corp.,CBT,chemicals,materials
+2069,"Summit Materials, Inc.",SUM,construction-materials,materials
+2070,"CEMEX, S.A.B. de C.V.",CX,construction-materials,materials
+2071,"Forterra, Inc",FRTA,construction-materials,materials
+2072,Martin Marietta Materials Inc.,MLM,construction-materials,materials
+2073,Eagle Materials Inc.,EXP,construction-materials,materials
+2074,"U S Concrete, Inc.",USCR,construction-materials,materials
+2075,Caesarstone Ltd,CSTE,construction-materials,materials
+2076,Vulcan Materials Company,VMC,construction-materials,materials
+2077,James Hardie Industries PLC,JHX,construction-materials,materials
+2078,Crown Holdings Inc.,CCK,containers-and-packaging,materials
+2079,Graphic Packaging Holding Company,GPK,containers-and-packaging,materials
+2080,Avery Dennison Corporation,AVY,containers-and-packaging,materials
+2081,Silgan Holdings Inc.,SLGN,containers-and-packaging,materials
+2082,Sonoco Products Co.,SON,containers-and-packaging,materials
+2083,Packaging Corp. of America,PKG,containers-and-packaging,materials
+2084,"Owens-Illinois, Inc.",OI,containers-and-packaging,materials
+2085,Sealed Air Corporation,SEE,containers-and-packaging,materials
+2086,Myers Industries Inc.,MYE,containers-and-packaging,materials
+2087,"AptarGroup, Inc.",ATR,containers-and-packaging,materials
+2088,Ball Corporation,BLL,containers-and-packaging,materials
+2089,WestRock Co.,WRK,containers-and-packaging,materials
+2090,Amcor PLC,AMCR,containers-and-packaging,materials
+2091,"Berry Global Group, Inc.",BERY,containers-and-packaging,materials
+2092,"Greif, Inc.",GEF,containers-and-packaging,materials
+2093,Alcoa Corp.,AA,metals-and-mining,materials
+2094,Commercial Metals Company,CMC,metals-and-mining,materials
+2095,Steel Dynamics Inc.,STLD,metals-and-mining,materials
+2096,Kaiser Aluminum Corporation,KALU,metals-and-mining,materials
+2097,Goldcorp Inc.,GG,metals-and-mining,materials
+2098,Freeport-McMoRan Copper & Gold Inc.,FCX,metals-and-mining,materials
+2099,Nucor Corporation,NUE,metals-and-mining,materials
+2100,Schnitzer Steel Industries Inc.,SCHN,metals-and-mining,materials
+2101,Carpenter Technology Corp.,CRS,metals-and-mining,materials
+2102,Reliance Steel & Aluminum Co.,RS,metals-and-mining,materials
+2103,Materion Corporation,MTRN,metals-and-mining,materials
+2104,Cleveland-Cliffs Inc.,CLF,metals-and-mining,materials
+2105,Southern Copper Corp.,SCCO,metals-and-mining,materials
+2106,Agnico Eagle Mines Ltd.,AEM,metals-and-mining,materials
+2107,Coeur d'Alene Mines Corporation,CDE,metals-and-mining,materials
+2108,Ryerson Holding Corporation,RYI,metals-and-mining,materials
+2109,"Golden Star Resources, Ltd.",GSS,metals-and-mining,materials
+2110,"U.S. Silica Holdings, Inc.",SLCA,metals-and-mining,materials
+2111,Newmont Corp.,NEM,metals-and-mining,materials
+2112,Allegheny Technologies Inc.,ATI,metals-and-mining,materials
+2113,United States Steel Corp.,X,metals-and-mining,materials
+2114,Century Aluminum Co.,CENX,metals-and-mining,materials
+2115,Compania de Minas Buenaventura SA,BVN,metals-and-mining,materials
+2116,Timken Steel Corporation,TMST,metals-and-mining,materials
+2117,Hi-Crush Inc.,HCR,metals-and-mining,materials
+2118,AK Steel Holding Corporation,AKS,metals-and-mining,materials
+2119,"Royal Gold, Inc.",RGLD,metals-and-mining,materials
+2120,Kinross Gold Corporation,KGC,metals-and-mining,materials
+2121,Compass Minerals International Inc.,CMP,metals-and-mining,materials
+2122,Franco-Nevada Corp.,FNV,metals-and-mining,materials
+2123,Pan American Silver Corp.,PAAS,metals-and-mining,materials
+2124,Barrick Gold Corporation,GOLD,metals-and-mining,materials
+2125,"Olympic Steel, Inc.",ZEUS,metals-and-mining,materials
+2126,Kirkland Lake Gold Ltd.,KL,metals-and-mining,materials
+2127,First Majestic Silver Corp.,AG,metals-and-mining,materials
+2128,"New Gold, Inc.",NGD,metals-and-mining,materials
+2129,SunCoke Energy Inc.,SXC,metals-and-mining,materials
+2130,Hecla Mining Co.,HL,metals-and-mining,materials
+2131,Wheaton Precious Metals Corp.,WPM,metals-and-mining,materials
+2132,Haynes International Inc.,HAYN,metals-and-mining,materials
+2133,Ferroglobe PLC,GSM,metals-and-mining,materials
+2134,Sandstorm Gold Ltd,SAND,metals-and-mining,materials
+2135,"Worthington Industries, Inc.",WOR,metals-and-mining,materials
+2136,KapStone Paper and Packaging Corporation,KS,paper-and-forest-products,materials
+2137,International Paper Co.,IP,paper-and-forest-products,materials
+2138,Boise Cascade Company,BCC,paper-and-forest-products,materials
+2139,Louisiana-Pacific Corp.,LPX,paper-and-forest-products,materials
+2140,"Neenah Paper, Inc.",NP,paper-and-forest-products,materials
+2141,Clearwater Paper Corporation,CLW,paper-and-forest-products,materials
+2142,Schweitzer-Mauduit International Inc.,SWM,paper-and-forest-products,materials
+2143,Domtar Corporation,UFS,paper-and-forest-products,materials
+2144,PH Glatfelter Co.,GLT,paper-and-forest-products,materials
+2145,Iridium Communications Inc.,IRDM,diversified-telecommunications,telecommunication-services
+2146,Verizon Communications Inc.,VZ,diversified-telecommunications,telecommunication-services
+2147,"AT&T, Inc.",T,diversified-telecommunications,telecommunication-services
+2148,ORBCOMM Inc.,ORBC,diversified-telecommunications,telecommunication-services
+2149,8x8 Inc.,EGHT,diversified-telecommunications,telecommunication-services
+2150,"ATN International, Inc.",ATNI,diversified-telecommunications,telecommunication-services
+2151,Consolidated Communications Holdings Inc.,CNSL,diversified-telecommunications,telecommunication-services
+2152,"CenturyLink, Inc.",CTL,diversified-telecommunications,telecommunication-services
+2153,"Zayo Group Holdings, Inc.",ZAYO,diversified-telecommunications,telecommunication-services
+2154,Vonage Holdings Corporation,VG,diversified-telecommunications,telecommunication-services
+2155,Cogent Communications Group Inc.,CCOI,diversified-telecommunications,telecommunication-services
+2156,Cincinnati Bell Inc.,CBB,diversified-telecommunications,telecommunication-services
+2157,Frontier Communications Corporation,FTR,diversified-telecommunications,telecommunication-services
+2158,Digi International Inc.,DGII,diversified-telecommunications,telecommunication-services
+2159,"Ooma, Inc.",OOMA,diversified-telecommunications,telecommunication-services
+2160,"Spok Holdings, Inc.",SPOK,wireless-telecommunication-services,telecommunication-services
+2161,SBA Communications Corp.,SBAC,wireless-telecommunication-services,telecommunication-services
+2162,"TeleNav, Inc.",TNAV,wireless-telecommunication-services,telecommunication-services
+2163,"T-Mobile US, Inc.",TMUS,wireless-telecommunication-services,telecommunication-services
+2164,United States Cellular Corp.,USM,wireless-telecommunication-services,telecommunication-services
+2165,Telephone & Data Systems Inc.,TDS,wireless-telecommunication-services,telecommunication-services
+2166,Shenandoah Telecommunications Company,SHEN,wireless-telecommunication-services,telecommunication-services
+2167,"RingCentral, Inc.",RNG,wireless-telecommunication-services,telecommunication-services
+2168,Sprint Nextel Corp.,S,wireless-telecommunication-services,telecommunication-services
+2169,"NextEra Energy, Inc.",NEE,electric-utilities,utilities
+2170,"American Electric Power Co., Inc.",AEP,electric-utilities,utilities
+2171,Edison International,EIX,electric-utilities,utilities
+2172,Entergy Corporation,ETR,electric-utilities,utilities
+2173,El Paso Electric Co.,EE,electric-utilities,utilities
+2174,Southern Company,SO,electric-utilities,utilities
+2175,Xcel Energy Inc.,XEL,electric-utilities,utilities
+2176,"IdaCorp, Inc.",IDA,electric-utilities,utilities
+2177,Pinnacle West Capital Corporation,PNW,electric-utilities,utilities
+2178,"PNM Resources, Inc.",PNM,electric-utilities,utilities
+2179,Portland General Electric Company,POR,electric-utilities,utilities
+2180,FirstEnergy Corp.,FE,electric-utilities,utilities
+2181,Otter Tail Corporation,OTTR,electric-utilities,utilities
+2182,Exelon Corporation,EXC,electric-utilities,utilities
+2183,"Spark Energy, Inc.",SPKE,electric-utilities,utilities
+2184,Eversource Energy,ES,electric-utilities,utilities
+2185,Duke Energy Corporation,DUK,electric-utilities,utilities
+2186,PPL Corporation,PPL,electric-utilities,utilities
+2187,"Evergy, Inc.",EVRG,electric-utilities,utilities
+2188,"Clearway Energy, Inc.",CWEN,electric-utilities,utilities
+2189,OGE Energy Corp.,OGE,electric-utilities,utilities
+2190,MGE Energy Inc.,MGEE,electric-utilities,utilities
+2191,"ALLETE, Inc.",ALE,electric-utilities,utilities
+2192,ONEOK Inc.,OKE,gas-utilities,utilities
+2193,"ONE Gas, Inc.",OGS,gas-utilities,utilities
+2194,"South Jersey Industries, Inc.",SJI,gas-utilities,utilities
+2195,Chesapeake Utilities Corporation,CPK,gas-utilities,utilities
+2196,Northwest Natural Gas Company,NWN,gas-utilities,utilities
+2197,National Fuel Gas Co.,NFG,gas-utilities,utilities
+2198,Southwest Gas Corporation,SWX,gas-utilities,utilities
+2199,Enbridge Inc.,ENB,gas-utilities,utilities
+2200,Buckeye Partners LP,BPL,gas-utilities,utilities
+2201,Atmos Energy Corporation,ATO,gas-utilities,utilities
+2202,Spire Inc,SR,gas-utilities,utilities
+2203,UGI Corp.,UGI,gas-utilities,utilities
+2204,New Jersey Resources Corp.,NJR,gas-utilities,utilities
+2205,Ormat Technologies Inc.,ORA,independent-power-producers,utilities
+2206,Brookfield Renewable Partners L.P.,BEP,independent-power-producers,utilities
+2207,"NRG Energy, Inc.",NRG,independent-power-producers,utilities
+2208,The AES Corporation,AES,independent-power-producers,utilities
+2209,Pattern Energy Group Inc.,PEGI,independent-power-producers,utilities
+2210,"Vivint Solar, Inc.",VSLR,independent-power-producers,utilities
+2211,"Sky Solar Holdings, Ltd.",SKYS,independent-power-producers,utilities
+2212,Northwestern Corp.,NWE,multi-utilities,utilities
+2213,SCANA Corp.,SCG,multi-utilities,utilities
+2214,DTE Energy Co.,DTE,multi-utilities,utilities
+2215,PG & E Corp.,PCG,multi-utilities,utilities
+2216,CMS Energy Corp.,CMS,multi-utilities,utilities
+2217,UNITIL Corporation,UTL,multi-utilities,utilities
+2218,Public Service Enterprise Group Inc.,PEG,multi-utilities,utilities
+2219,NiSource Inc.,NI,multi-utilities,utilities
+2220,Black Hills Corporation,BKH,multi-utilities,utilities
+2221,Alliant Energy Corporation,LNT,multi-utilities,utilities
+2222,Vectren Corporation,VVC,multi-utilities,utilities
+2223,Wisconsin Energy Corp.,WEC,multi-utilities,utilities
+2224,Avista Corp.,AVA,multi-utilities,utilities
+2225,MDU Resources Group Inc.,MDU,multi-utilities,utilities
+2226,Ameren Corporation,AEE,multi-utilities,utilities
+2227,"Dominion Energy, Inc.",D,multi-utilities,utilities
+2228,"CenterPoint Energy, Inc.",CNP,multi-utilities,utilities
+2229,Sempra Energy,SRE,multi-utilities,utilities
+2230,Consolidated Edison Inc.,ED,multi-utilities,utilities
+2231,American States Water Company,AWR,water-utilities,utilities
+2232,"Essential Utilities, Inc.",WTRG,water-utilities,utilities
+2233,"American Water Works Company, Inc.",AWK,water-utilities,utilities
+2234,California Water Service Group,CWT,water-utilities,utilities
+2235,Consolidated Water Co. Ltd.,CWCO,water-utilities,utilities
